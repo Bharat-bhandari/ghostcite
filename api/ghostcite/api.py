@@ -1,0 +1,113 @@
+import json
+import logging
+import os
+from contextlib import asynccontextmanager
+from pathlib import Path
+
+import asyncpg
+import httpx
+from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel
+
+from ghostcite.config import DATABASE_URL, USER_EMAIL
+from ghostcite.checker import Report, run_check
+from ghostcite.db import RetractionStore
+from ghostcite.openalex import OpenAlexClient
+
+logger = logging.getLogger(__name__)
+
+ROOT = Path(__file__).resolve().parents[2]
+FINDINGS = ROOT / "data" / "findings" / "summary.json"
+
+# Precached on deploy by scripts/warm_cache.py, so a first-time visitor never
+# waits on a cold lookup.
+EXAMPLES = [
+    {
+        "identifier": "10.1016/S0140-6736(20)31180-6",
+        "label": "The Surgisphere hydroxychloroquine study",
+        "note": "Retracted June 2020. Its own references were all cited in good faith.",
+    },
+    {
+        "identifier": "10.1038/nature04533",
+        "label": "The amyloid-beta *56 Alzheimer's paper",
+        "note": "Retracted 2024 after 18 years and thousands of citations.",
+    },
+    {
+        "identifier": "10.1016/S0140-6736(97)11096-0",
+        "label": "Wakefield MMR (1998)",
+        "note": "Retracted 2010. Still cited today.",
+    },
+]
+
+store = RetractionStore()
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    app.state.pool = await asyncpg.create_pool(DATABASE_URL, min_size=2, max_size=10)
+    app.state.http = httpx.AsyncClient(
+        headers={"User-Agent": f"GhostCite/1.0 (mailto:{USER_EMAIL})"},
+        timeout=20.0,
+    )
+    await store.load(app.state.pool)
+    app.state.oa = OpenAlexClient(app.state.http, app.state.pool, USER_EMAIL)
+    yield
+    await app.state.http.aclose()
+    await app.state.pool.close()
+
+
+app = FastAPI(title="GhostCite API", version="1.0.0", lifespan=lifespan)
+
+# Comma-separated origins; defaults to local dev.
+_origins = os.getenv(
+    "CORS_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000"
+).split(",")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[o.strip() for o in _origins if o.strip()],
+    allow_credentials=False,
+    allow_methods=["GET", "POST"],
+    allow_headers=["*"],
+)
+
+
+class CheckReq(BaseModel):
+    identifier: str
+
+
+@app.get("/health")
+async def health():
+    return {
+        "status": "ok",
+        "flagged_count": len(store.flagged_set),
+        "retracted_count": len(store.retracted_set),
+        "concern_count": len(store.flagged_set) - len(store.retracted_set),
+    }
+
+
+@app.get("/api/examples")
+async def examples():
+    return {"examples": EXAMPLES}
+
+
+@app.get("/api/stats")
+async def stats():
+    """Headline numbers from the bulk run, written by scripts/bulk_analysis.py."""
+    if not FINDINGS.exists():
+        raise HTTPException(status_code=404, detail="No findings generated yet.")
+    return json.loads(FINDINGS.read_text())
+
+
+@app.post("/api/check", response_model=Report)
+async def check_endpoint(req: CheckReq):
+    # Only the two failures a client can act on are translated. Anything else
+    # is a bug and should surface as a 500 with a real traceback in the logs.
+    try:
+        return await run_check(req.identifier, app.state.oa, store)
+    except LookupError as e:
+        raise HTTPException(status_code=404, detail=str(e))
+    except httpx.HTTPError as e:
+        logger.exception("OpenAlex request failed for %s", req.identifier)
+        raise HTTPException(status_code=502, detail=f"OpenAlex unavailable: {e}")
