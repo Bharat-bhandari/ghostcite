@@ -1,11 +1,20 @@
 """Central config, loaded from the environment (see .env.example)."""
 
 import os
+from pathlib import Path
 from urllib.parse import quote
 
 from dotenv import load_dotenv
 
-load_dotenv()
+# Look for .env at the repo root and under api/, so `python scripts/ingest.py`
+# and `uvicorn ghostcite.api:app` both pick it up regardless of cwd. Real
+# environment variables always win (that is how the container is configured).
+_API_DIR = Path(__file__).resolve().parents[1]
+_ROOT = _API_DIR.parent
+for _candidate in (_ROOT / ".env", _API_DIR / ".env"):
+    if _candidate.exists():
+        load_dotenv(_candidate, override=False)
+load_dotenv(override=False)
 
 
 def _require(name: str) -> str:
@@ -30,9 +39,16 @@ def _build_dsn() -> str:
     password = quote(_require("PGPASSWORD"), safe="")
     host = os.getenv("PGHOST", "127.0.0.1")
     port = os.getenv("PGPORT", "5432")
-    database = os.getenv("PGDATABASE", "retraction_db")
+    database = os.getenv("PGDATABASE", "ghostcite")
     return f"postgresql://{user}:{password}@{host}:{port}/{database}"
 
 
 DATABASE_URL = _build_dsn()
 USER_EMAIL = os.getenv("USER_EMAIL", "")
+
+# Optional authenticated OpenAlex access: much higher rate limits than the
+# anonymous polite pool. Left empty, everything falls back to mailto only.
+OPENALEX_API_KEY = os.getenv("OPENALEX_API_KEY", "")
+# How the key is sent: "param" puts api_key in the query string, "bearer"
+# sends an Authorization header. Verify which your account expects.
+OPENALEX_AUTH_MODE = os.getenv("OPENALEX_AUTH_MODE", "param").lower()

@@ -1,0 +1,97 @@
+{
+  "generated": "2026-07-31",
+  "anchor": null,
+  "cohort": {
+    "mode": "random_sample",
+    "filter": "from_publication_date:2024-01-01,type:article,has_doi:true",
+    "seed": 7,
+    "requested_limit": 300,
+    "analysed": 300,
+    "failed": 0
+  },
+  "aggregate": {
+    "papers_analysed": 300,
+    "selection_biased": false,
+    "cite_retracted_directly": {
+      "count": 6,
+      "pct": 2.0
+    },
+    "cite_retracted_indirectly": {
+      "count": 59,
+      "pct": 19.7
+    },
+    "cite_after_retraction": {
+      "count": 28,
+      "pct": 9.3
+    },
+    "clean": {
+      "count": 241,
+      "pct": 80.3
+    },
+    "score_median": 0.0,
+    "score_max": 17.5,
+    "median_references": 12.5,
+    "worst_offenders": [
+      {
+        "title": "Multifunctional role of ZnO nanoparticles: antibacterial, antifungal, synergistic, antioxidant, and dye degradation properties",
+        "year": 2026,
+        "score": 17.5,
+        "post_retraction_count": 5
+      },
+      {
+        "title": "Guided Tissue Regeneration Membranes: Review of Innovations and Applications in Immunocompromised Patients",
+        "year": 2025,
+        "score": 14.8,
+        "post_retraction_count": 5
+      },
+      {
+        "title": "Mechanical Modulation, Physiological Roles, and Imaging Innovations of Intercellular Calcium Waves in Living Systems",
+        "year": 2025,
+        "score": 3.7,
+        "post_retraction_count": 5
+      },
+      {
+        "title": "Mechanical Modulation, Physiological Roles, and Imaging Innovations of Intercellular Calcium Waves in Living Systems",
+        "year": 2025,
+        "score": 3.7,
+        "post_retraction_count": 5
+      },
+      {
+        "title": "The role of tryptophan metabolism and tolerogenic dendritic cells in maintaining immune tolerance: Insights into celiac disease pathogenesis",
+        "year": 2024,
+        "score": 7.2,
+        "post_retraction_count": 3
+      },
+      {
+        "title": "The role of tryptophan metabolism and tolerogenic dendritic cells in maintaining immune tolerance: Insights into celiac disease pathogenesis",
+        "year": 2024,
+        "score": 7.2,
+        "post_retraction_count": 3
+      },
+      {
+        "title": "PFKFB3 decreases \u03b1-ketoglutarate production while partial PFKFB3 knockdown in macrophages ameliorates arthritis in tumor necrosis factor-transgenic mice",
+        "year": 2025,
+        "score": 13.1,
+        "post_retraction_count": 2
+      },
+      {
+        "title": "PFKFB3 decreases \u03b1-ketoglutarate production while partial PFKFB3 knockdown in macrophages ameliorates arthritis in tumor necrosis factor-transgenic mice",
+        "year": 2025,
+        "score": 13.1,
+        "post_retraction_count": 2
+      },
+      {
+        "title": "Arthritis Management: Patient-Reported Health Care Provider Screening, Counseling, and Recommendations for Physical Activity",
+        "year": 2024,
+        "score": 10.0,
+        "post_retraction_count": 2
+      },
+      {
+        "title": "Arthritis Management: Patient-Reported Health Care Provider Screening, Counseling, and Recommendations for Physical Activity",
+        "year": 2024,
+        "score": 10.0,
+        "post_retraction_count": 2
+      }
+    ]
+  }
+}

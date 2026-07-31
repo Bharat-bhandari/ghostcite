@@ -1,0 +1,5621 @@
+{
+  "generated": "2026-07-31",
+  "anchor": {
+    "openalex_id": "W3027680906",
+    "doi": "https://doi.org/10.1016/s0140-6736(20)31180-6",
+    "title": "RETRACTED: Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis",
+    "retraction_date": "2020-06-05"
+  },
+  "cohort": {
+    "from_publication_date": "2020-09-03",
+    "lag_days_excluded": 90,
+    "requested_limit": 300,
+    "analysed": 300,
+    "failed": 0
+  },
+  "aggregate": {
+    "papers_analysed": 300,
+    "cite_retracted_directly": {
+      "count": 300,
+      "pct": 100.0
+    },
+    "cite_retracted_indirectly": {
+      "count": 271,
+      "pct": 90.3
+    },
+    "cite_after_retraction": {
+      "count": 300,
+      "pct": 100.0
+    },
+    "clean": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "score_median": 17.5,
+    "score_max": 100.0,
+    "median_references": 57.5,
+    "worst_offenders": [
+      {
+        "title": "Inconsistent and incomplete retraction of published research: A cross-sectional study on Covid-19 retractions and recommendations to mitigate risks for research, policy and practice",
+        "year": 2021,
+        "score": 100.0,
+        "post_retraction_count": 130
+      },
+      {
+        "title": "Biased, wrong and counterfeited evidences published during the COVID-19 pandemic, a systematic review of retracted COVID-19 papers",
+        "year": 2022,
+        "score": 100.0,
+        "post_retraction_count": 69
+      },
+      {
+        "title": "Reasons and implications of retracted articles in Brazil",
+        "year": 2021,
+        "score": 100.0,
+        "post_retraction_count": 45
+      },
+      {
+        "title": "Characteristics of global retractions of schizophrenia-related publications: A bibliometric analysis",
+        "year": 2022,
+        "score": 100.0,
+        "post_retraction_count": 43
+      },
+      {
+        "title": "Reimagining the peer\u2010review system for translational health science journals",
+        "year": 2021,
+        "score": 88.8,
+        "post_retraction_count": 43
+      },
+      {
+        "title": "More consideration is needed for retracted non-Cochrane systematic reviews in medicine: a systematic review",
+        "year": 2021,
+        "score": 100.0,
+        "post_retraction_count": 42
+      },
+      {
+        "title": "Research integrity during the COVID-19 pandemic: Perspectives of health science researchers at an Academic Health Science Center",
+        "year": 2022,
+        "score": 100.0,
+        "post_retraction_count": 33
+      },
+      {
+        "title": "Dynamics of cross-platform attention to retracted papers",
+        "year": 2022,
+        "score": 72.0,
+        "post_retraction_count": 33
+      },
+      {
+        "title": "The impact of COVID-19 on the debate on open science: a qualitative analysis of published materials from the period of the pandemic",
+        "year": 2024,
+        "score": 51.7,
+        "post_retraction_count": 31
+      },
+      {
+        "title": "Retracted randomized controlled trials were cited and not corrected in systematic reviews and clinical practice guidelines",
+        "year": 2022,
+        "score": 100.0,
+        "post_retraction_count": 30
+      }
+    ]
+  },
+  "papers": [
+    {
+      "openalex_id": "W3113195742",
+      "doi": "https://doi.org/10.1159/000512592",
+      "title": "Association of Sex, Age, and Comorbidities with Mortality in COVID-19 Patients: A Systematic Review and Meta-Analysis",
+      "year": 2020,
+      "cited_by_count": 517,
+      "total_references": 54,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 2,
+        "unclear_timing": 1
+      },
+      "contamination_score": 15.8
+    },
+    {
+      "openalex_id": "W4366992020",
+      "doi": "https://doi.org/10.1001/jama.2023.4221",
+      "title": "Emulation of Randomized Clinical Trials With Nonrandomized Database Analyses",
+      "year": 2023,
+      "cited_by_count": 391,
+      "total_references": 53,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 2
+      },
+      "contamination_score": 8.3
+    },
+    {
+      "openalex_id": "W3162883576",
+      "doi": "https://doi.org/10.1186/s12941-021-00438-7",
+      "title": "COVID-19: breaking down a global health crisis",
+      "year": 2021,
+      "cited_by_count": 377,
+      "total_references": 314,
+      "level1_retractions": 2,
+      "level1_concerns": 1,
+      "level2_intermediaries": 20,
+      "level2_retraction_hits": 21,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 20,
+        "unclear_timing": 5
+      },
+      "contamination_score": 5.5
+    },
+    {
+      "openalex_id": "W3092455678",
+      "doi": "https://doi.org/10.1016/j.ejphar.2020.173644",
+      "title": "Treatment for COVID-19: An overview",
+      "year": 2020,
+      "cited_by_count": 367,
+      "total_references": 24,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 2
+      },
+      "contamination_score": 17.2
+    },
+    {
+      "openalex_id": "W3172207918",
+      "doi": "https://doi.org/10.1038/s41392-021-00653-w",
+      "title": "Molecular mechanism of interaction between SARS-CoV-2 and host cells and interventional therapy",
+      "year": 2021,
+      "cited_by_count": 353,
+      "total_references": 322,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 27,
+      "level2_retraction_hits": 17,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 25,
+        "unclear_timing": 1
+      },
+      "contamination_score": 4.3
+    },
+    {
+      "openalex_id": "W3108023207",
+      "doi": "https://doi.org/10.1186/s12889-020-10103-x",
+      "title": "Misinformation about COVID-19: evidence for differential latent profiles and a strong association with trust in science",
+      "year": 2021,
+      "cited_by_count": 278,
+      "total_references": 71,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 2
+      },
+      "contamination_score": 7.9
+    },
+    {
+      "openalex_id": "W3171995498",
+      "doi": "https://doi.org/10.1186/s12874-021-01304-y",
+      "title": "Open science saves lives: lessons from the COVID-19 pandemic",
+      "year": 2021,
+      "cited_by_count": 267,
+      "total_references": 116,
+      "level1_retractions": 4,
+      "level1_concerns": 1,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 36,
+      "post_retraction_count": 29,
+      "status_breakdown": {
+        "post_retraction": 30,
+        "predates_retraction": 9,
+        "unclear_timing": 2
+      },
+      "contamination_score": 42.0
+    },
+    {
+      "openalex_id": "W3179372724",
+      "doi": "https://doi.org/10.1001/jamanetworkopen.2021.16901",
+      "title": "Clinical Characterization and Prediction of Clinical Severity of SARS-CoV-2 Infection Among US Adults Using Data From the US National COVID Cohort Collaborative",
+      "year": 2021,
+      "cited_by_count": 250,
+      "total_references": 39,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "unclear_timing": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 22.2
+    },
+    {
+      "openalex_id": "W3092412936",
+      "doi": "https://doi.org/10.1371/journal.pone.0240011",
+      "title": "COVID-SCORE: A global survey to assess public perceptions of government responses to COVID-19 (COVID-SCORE-10)",
+      "year": 2020,
+      "cited_by_count": 248,
+      "total_references": 44,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 16.7
+    },
+    {
+      "openalex_id": "W3091944910",
+      "doi": "https://doi.org/10.1007/s10753-020-01337-3",
+      "title": "Inflammation Triggered by SARS-CoV-2 and ACE2 Augment Drives Multiple Organ Failure of Severe COVID-19: Molecular Mechanisms and Implications",
+      "year": 2020,
+      "cited_by_count": 236,
+      "total_references": 208,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 22,
+      "level2_retraction_hits": 14,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 20,
+        "post_retraction": 6,
+        "unclear_timing": 3
+      },
+      "contamination_score": 8.7
+    },
+    {
+      "openalex_id": "W3118664028",
+      "doi": "https://doi.org/10.31083/j.rcm.2020.04.195",
+      "title": "Positive and negative impact of social media in the COVID-19 era",
+      "year": 2020,
+      "cited_by_count": 227,
+      "total_references": 25,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 2
+      },
+      "contamination_score": 32.0
+    },
+    {
+      "openalex_id": "W3156399049",
+      "doi": "https://doi.org/10.1016/s2214-109x(20)30542-8",
+      "title": "How COVID-19 has fundamentally changed clinical research in global health",
+      "year": 2021,
+      "cited_by_count": 225,
+      "total_references": 103,
+      "level1_retractions": 4,
+      "level1_concerns": 0,
+      "level2_intermediaries": 21,
+      "level2_retraction_hits": 21,
+      "post_retraction_count": 7,
+      "status_breakdown": {
+        "post_retraction": 8,
+        "predates_retraction": 20
+      },
+      "contamination_score": 23.6
+    },
+    {
+      "openalex_id": "W3118014028",
+      "doi": "https://doi.org/10.1016/j.chest.2020.12.026",
+      "title": "Medical Education During the COVID-19 Pandemic",
+      "year": 2020,
+      "cited_by_count": 224,
+      "total_references": 60,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 1,
+        "post_retraction": 2
+      },
+      "contamination_score": 14.0
+    },
+    {
+      "openalex_id": "W3018389189",
+      "doi": "https://doi.org/10.1002/14651858.cd013587.pub2",
+      "title": "Chloroquine or hydroxychloroquine for prevention and treatment of COVID-19",
+      "year": 2021,
+      "cited_by_count": 220,
+      "total_references": 107,
+      "level1_retractions": 4,
+      "level1_concerns": 0,
+      "level2_intermediaries": 37,
+      "level2_retraction_hits": 40,
+      "post_retraction_count": 9,
+      "status_breakdown": {
+        "predates_retraction": 39,
+        "post_retraction": 10,
+        "unclear_timing": 1
+      },
+      "contamination_score": 30.3
+    },
+    {
+      "openalex_id": "W3048223582",
+      "doi": "https://doi.org/10.3389/fphar.2020.01205",
+      "title": "Response to the Novel Corona Virus (COVID-19) Pandemic Across Africa: Successes, Challenges, and Implications for the Future",
+      "year": 2020,
+      "cited_by_count": 216,
+      "total_references": 313,
+      "level1_retractions": 4,
+      "level1_concerns": 0,
+      "level2_intermediaries": 32,
+      "level2_retraction_hits": 30,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "predates_retraction": 29,
+        "unclear_timing": 3,
+        "post_retraction": 9
+      },
+      "contamination_score": 8.5
+    },
+    {
+      "openalex_id": "W3128106047",
+      "doi": "https://doi.org/10.1038/s41467-021-21220-5",
+      "title": "Methodological quality of COVID-19 clinical research",
+      "year": 2021,
+      "cited_by_count": 190,
+      "total_references": 50,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 11
+      },
+      "contamination_score": 22.7
+    },
+    {
+      "openalex_id": "W3090082271",
+      "doi": "https://doi.org/10.1136/medethics-2020-106494",
+      "title": "The carnage of substandard research during the COVID-19 pandemic: a call for quality",
+      "year": 2020,
+      "cited_by_count": 185,
+      "total_references": 52,
+      "level1_retractions": 23,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 25,
+      "status_breakdown": {
+        "post_retraction": 25,
+        "unclear_timing": 1,
+        "predates_retraction": 3
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3119137505",
+      "doi": "https://doi.org/10.1186/s12874-020-01190-w",
+      "title": "COVID-19-related medical research: a meta-research and critical appraisal",
+      "year": 2021,
+      "cited_by_count": 184,
+      "total_references": 40,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "unclear_timing": 1,
+        "predates_retraction": 3
+      },
+      "contamination_score": 25.3
+    },
+    {
+      "openalex_id": "W3092501936",
+      "doi": "https://doi.org/10.1111/anae.15263",
+      "title": "False individual patient data and zombie randomised controlled trials submitted to Anaesthesia",
+      "year": 2020,
+      "cited_by_count": 174,
+      "total_references": 18,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 5,
+        "predates_retraction": 1
+      },
+      "contamination_score": 44.6
+    },
+    {
+      "openalex_id": "W3116133814",
+      "doi": "https://doi.org/10.1186/s12936-020-03541-w",
+      "title": "Malaria and COVID-19: unmasking their ties",
+      "year": 2020,
+      "cited_by_count": 163,
+      "total_references": 59,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 2,
+        "predates_retraction": 3
+      },
+      "contamination_score": 9.3
+    },
+    {
+      "openalex_id": "W3156220327",
+      "doi": "https://doi.org/10.1007/s13238-021-00836-9",
+      "title": "High-throughput screening identifies established drugs as SARS-CoV-2 PLpro inhibitors",
+      "year": 2021,
+      "cited_by_count": 155,
+      "total_references": 44,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 9
+      },
+      "contamination_score": 15.8
+    },
+    {
+      "openalex_id": "W3086670596",
+      "doi": "https://doi.org/10.1016/j.drudis.2020.09.010",
+      "title": "Chloroquine against malaria, cancers and viral diseases",
+      "year": 2020,
+      "cited_by_count": 150,
+      "total_references": 117,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 19,
+      "level2_retraction_hits": 18,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "predates_retraction": 20,
+        "post_retraction": 5,
+        "unclear_timing": 1
+      },
+      "contamination_score": 12.9
+    },
+    {
+      "openalex_id": "W3115815435",
+      "doi": "https://doi.org/10.1080/1744666x.2021.1847640",
+      "title": "Natural history of COVID-19 and therapeutic options",
+      "year": 2020,
+      "cited_by_count": 149,
+      "total_references": 206,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 40,
+      "level2_retraction_hits": 37,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 41,
+        "post_retraction": 4,
+        "unclear_timing": 10
+      },
+      "contamination_score": 11.7
+    },
+    {
+      "openalex_id": "W3127559895",
+      "doi": "https://doi.org/10.3389/fimmu.2020.603615",
+      "title": "Indicator Regularized Non-Negative Matrix Factorization Method-Based Drug Repurposing for COVID-19",
+      "year": 2021,
+      "cited_by_count": 144,
+      "total_references": 61,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 5
+      },
+      "contamination_score": 14.2
+    },
+    {
+      "openalex_id": "W3118645466",
+      "doi": "https://doi.org/10.1186/s12874-021-01303-z",
+      "title": "A roadmap to using randomization in clinical trials",
+      "year": 2021,
+      "cited_by_count": 132,
+      "total_references": 124,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3
+      },
+      "contamination_score": 6.8
+    },
+    {
+      "openalex_id": "W3092382993",
+      "doi": "https://doi.org/10.1093/jac/dkaa403",
+      "title": "Efficacy of chloroquine or hydroxychloroquine in COVID-19 patients: a systematic review and meta-analysis",
+      "year": 2020,
+      "cited_by_count": 131,
+      "total_references": 92,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 35,
+      "level2_retraction_hits": 38,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 35,
+        "post_retraction": 2,
+        "unclear_timing": 4
+      },
+      "contamination_score": 23.3
+    },
+    {
+      "openalex_id": "W3121273931",
+      "doi": "https://doi.org/10.1093/bib/bbaa418",
+      "title": "Health informatics and EHR to support clinical research in the COVID-19 pandemic: an overview",
+      "year": 2021,
+      "cited_by_count": 131,
+      "total_references": 63,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 7.6
+    },
+    {
+      "openalex_id": "W3082786135",
+      "doi": "https://doi.org/10.1371/journal.pmed.1003252",
+      "title": "COVID-19 prevention and treatment: A critical analysis of chloroquine and hydroxychloroquine clinical pharmacology",
+      "year": 2020,
+      "cited_by_count": 123,
+      "total_references": 133,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 13,
+        "post_retraction": 2,
+        "unclear_timing": 1
+      },
+      "contamination_score": 8.3
+    },
+    {
+      "openalex_id": "W3120118518",
+      "doi": "https://doi.org/10.2196/22219",
+      "title": "What Every Reader Should Know About Studies Using Electronic Health Record Data but May Be Afraid to Ask",
+      "year": 2021,
+      "cited_by_count": 118,
+      "total_references": 26,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 27.7
+    },
+    {
+      "openalex_id": "W3081638099",
+      "doi": "https://doi.org/10.1007/s11606-020-06146-w",
+      "title": "Chloroquine and Hydroxychloroquine for the Treatment of COVID-19: a Systematic Review and Meta-analysis",
+      "year": 2020,
+      "cited_by_count": 115,
+      "total_references": 32,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 15,
+      "level2_retraction_hits": 17,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 16,
+        "unclear_timing": 3,
+        "post_retraction": 1
+      },
+      "contamination_score": 41.9
+    },
+    {
+      "openalex_id": "W3093510691",
+      "doi": "https://doi.org/10.3389/fpubh.2020.585832",
+      "title": "Rapid Assessment of Price Instability and Paucity of Medicines and Protection for COVID-19 Across Asia: Findings and Public Health Implications for the Future",
+      "year": 2020,
+      "cited_by_count": 114,
+      "total_references": 161,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 19,
+      "level2_retraction_hits": 23,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 19,
+        "post_retraction": 6,
+        "unclear_timing": 3
+      },
+      "contamination_score": 12.7
+    },
+    {
+      "openalex_id": "W4293802544",
+      "doi": "https://doi.org/10.1038/s41467-022-32310-3",
+      "title": "Reproducibility of real-world evidence studies using clinical practice data to inform regulatory and coverage decisions",
+      "year": 2022,
+      "cited_by_count": 112,
+      "total_references": 46,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 15.7
+    },
+    {
+      "openalex_id": "W3038867696",
+      "doi": "https://doi.org/10.1016/j.ijantimicag.2020.106214",
+      "title": "COVID-19 outpatients: early risk-stratified treatment with zinc plus low-dose hydroxychloroquine and azithromycin: a retrospective case series study",
+      "year": 2020,
+      "cited_by_count": 111,
+      "total_references": 74,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 19,
+      "level2_retraction_hits": 23,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 23,
+        "post_retraction": 2,
+        "unclear_timing": 3
+      },
+      "contamination_score": 20.4
+    },
+    {
+      "openalex_id": "W3094627045",
+      "doi": "https://doi.org/10.1080/07853890.2020.1839959",
+      "title": "Hydroxychloroquine: a comprehensive review and its controversial role in coronavirus disease 2019",
+      "year": 2020,
+      "cited_by_count": 111,
+      "total_references": 106,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 45,
+      "level2_retraction_hits": 50,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "predates_retraction": 48,
+        "post_retraction": 3,
+        "unclear_timing": 4
+      },
+      "contamination_score": 25.8
+    },
+    {
+      "openalex_id": "W3144949987",
+      "doi": "https://doi.org/10.1016/j.csbj.2021.04.001",
+      "title": "Dependence of SARS-CoV-2 infection on cholesterol-rich lipid raft and endosomal acidification",
+      "year": 2021,
+      "cited_by_count": 110,
+      "total_references": 87,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 11,
+        "unclear_timing": 2
+      },
+      "contamination_score": 10.6
+    },
+    {
+      "openalex_id": "W4224295799",
+      "doi": "https://doi.org/10.1093/ije/dyac076",
+      "title": "Identifying factors contributing to increased susceptibility to COVID-19 risk: a systematic review of Mendelian randomization studies",
+      "year": 2022,
+      "cited_by_count": 110,
+      "total_references": 160,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 18,
+      "level2_retraction_hits": 17,
+      "post_retraction_count": 9,
+      "status_breakdown": {
+        "post_retraction": 10,
+        "predates_retraction": 10
+      },
+      "contamination_score": 10.8
+    },
+    {
+      "openalex_id": "W3181856146",
+      "doi": "https://doi.org/10.1016/j.jesp.2021.104184",
+      "title": "Misplaced trust: When trust in science fosters belief in pseudoscience and the benefits of critical evaluation",
+      "year": 2021,
+      "cited_by_count": 108,
+      "total_references": 63,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3
+      },
+      "contamination_score": 13.3
+    },
+    {
+      "openalex_id": "W3093805839",
+      "doi": "https://doi.org/10.1021/acs.jproteome.0c00430",
+      "title": "Targeting Proteases for Treating COVID-19",
+      "year": 2020,
+      "cited_by_count": 106,
+      "total_references": 99,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 11,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 10,
+        "unclear_timing": 2
+      },
+      "contamination_score": 7.3
+    },
+    {
+      "openalex_id": "W4304080590",
+      "doi": "https://doi.org/10.1002/pds.5507",
+      "title": "HARmonized Protocol Template to Enhance Reproducibility of hypothesis evaluating real\u2010world evidence studies on treatment effects: A good practices report of a joint ISPE/ISPOR task force",
+      "year": 2022,
+      "cited_by_count": 106,
+      "total_references": 43,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 8,
+      "status_breakdown": {
+        "post_retraction": 8
+      },
+      "contamination_score": 33.5
+    },
+    {
+      "openalex_id": "W3083815350",
+      "doi": "https://doi.org/10.1016/j.bioorg.2020.104269",
+      "title": "Druggable targets of SARS-CoV-2 and treatment opportunities for COVID-19",
+      "year": 2020,
+      "cited_by_count": 105,
+      "total_references": 170,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 19,
+      "level2_retraction_hits": 12,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "predates_retraction": 16,
+        "post_retraction": 3,
+        "unclear_timing": 3
+      },
+      "contamination_score": 9.0
+    },
+    {
+      "openalex_id": "W4306842607",
+      "doi": "https://doi.org/10.53933/sspmpm.v2i4.69",
+      "title": "Forensic and Pharmaceutical Risks in the Organization of Pharmacotherapy of Covid, Post-Covid and Long-Covid Disorders. COVID-19 and Vaccination Practice Standards.",
+      "year": 2022,
+      "cited_by_count": 105,
+      "total_references": 75,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 2
+      },
+      "contamination_score": 5.2
+    },
+    {
+      "openalex_id": "W3125819062",
+      "doi": "https://doi.org/10.1007/s00253-021-11094-4",
+      "title": "Chloroquine and hydroxychloroquine in the treatment of COVID-19: the never-ending story",
+      "year": 2021,
+      "cited_by_count": 104,
+      "total_references": 124,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 26,
+      "level2_retraction_hits": 26,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 26,
+        "post_retraction": 4,
+        "unclear_timing": 2
+      },
+      "contamination_score": 14.8
+    },
+    {
+      "openalex_id": "W3085523713",
+      "doi": "https://doi.org/10.3233/jad-200831",
+      "title": "COVID-19: Review of a 21st Century Pandemic from Etiology to Neuro-psychiatric Implications",
+      "year": 2020,
+      "cited_by_count": 102,
+      "total_references": 205,
+      "level1_retractions": 2,
+      "level1_concerns": 1,
+      "level2_intermediaries": 18,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 14,
+        "unclear_timing": 4
+      },
+      "contamination_score": 6.0
+    },
+    {
+      "openalex_id": "W3124092284",
+      "doi": "https://doi.org/10.1001/jamanetworkopen.2020.33972",
+      "title": "Evaluation of Data Sharing After Implementation of the International Committee of Medical Journal Editors Data Sharing Statement Requirement",
+      "year": 2021,
+      "cited_by_count": 99,
+      "total_references": 64,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "post_retraction": 5,
+        "predates_retraction": 1
+      },
+      "contamination_score": 17.5
+    },
+    {
+      "openalex_id": "W3085841760",
+      "doi": "https://doi.org/10.1371/journal.pmed.1003293",
+      "title": "Interventions for treatment of COVID-19: A living systematic review with meta-analyses and trial sequential analyses (The LIVING Project)",
+      "year": 2020,
+      "cited_by_count": 92,
+      "total_references": 89,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 22,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 20,
+        "unclear_timing": 2
+      },
+      "contamination_score": 18.2
+    },
+    {
+      "openalex_id": "W3096306643",
+      "doi": "https://doi.org/10.1371/journal.pone.0241826",
+      "title": "Scientific quality of COVID-19 and SARS CoV-2 publications in the highest impact medical journals during the early phase of the pandemic: A case control study",
+      "year": 2020,
+      "cited_by_count": 92,
+      "total_references": 62,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 3,
+        "unclear_timing": 2
+      },
+      "contamination_score": 20.2
+    },
+    {
+      "openalex_id": "W3129458159",
+      "doi": "https://doi.org/10.1186/s12916-021-01920-x",
+      "title": "Following the science? Comparison of methodological and reporting quality of covid-19 and other research from the first wave of the pandemic",
+      "year": 2021,
+      "cited_by_count": 92,
+      "total_references": 44,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 5
+      },
+      "contamination_score": 12.1
+    },
+    {
+      "openalex_id": "W3153015123",
+      "doi": "https://doi.org/10.1016/j.ijid.2021.04.035",
+      "title": "Positive impact of oral hydroxychloroquine and povidone-iodine throat spray for COVID-19 prophylaxis: An open-label randomized trial",
+      "year": 2021,
+      "cited_by_count": 92,
+      "total_references": 35,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 11,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 10,
+        "unclear_timing": 1
+      },
+      "contamination_score": 26.3
+    },
+    {
+      "openalex_id": "W3092064257",
+      "doi": "https://doi.org/10.1016/j.jaip.2020.09.044",
+      "title": "Asthma and COPD Are Not Risk Factors for ICU Stay and Death in Case of SARS-CoV2 Infection",
+      "year": 2020,
+      "cited_by_count": 89,
+      "total_references": 29,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 25.3
+    },
+    {
+      "openalex_id": "W4283815557",
+      "doi": "https://doi.org/10.3390/ph15070827",
+      "title": "Selective COX-2 Inhibitors: Road from Success to Controversy and the Quest for Repurposing",
+      "year": 2022,
+      "cited_by_count": 85,
+      "total_references": 137,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 5,
+        "predates_retraction": 9
+      },
+      "contamination_score": 8.8
+    },
+    {
+      "openalex_id": "W3107151174",
+      "doi": "https://doi.org/10.1371/journal.pone.0242763",
+      "title": "A multicenter, randomized, open-label, controlled trial to evaluate the efficacy and tolerability of hydroxychloroquine and a retrospective study in adult patients with mild to moderate coronavirus disease 2019 (COVID-19)",
+      "year": 2020,
+      "cited_by_count": 81,
+      "total_references": 30,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 8,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 11,
+        "post_retraction": 2
+      },
+      "contamination_score": 38.7
+    },
+    {
+      "openalex_id": "W3118258583",
+      "doi": "https://doi.org/10.1007/s11739-020-02569-9",
+      "title": "COVID-19 treatment options: a difficult journey between failed attempts and experimental drugs",
+      "year": 2021,
+      "cited_by_count": 80,
+      "total_references": 78,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 8,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 10,
+        "post_retraction": 2
+      },
+      "contamination_score": 15.1
+    },
+    {
+      "openalex_id": "W3122859333",
+      "doi": "https://doi.org/10.1007/s12664-020-01129-5",
+      "title": "Publication ethics: Role and responsibility of authors",
+      "year": 2021,
+      "cited_by_count": 75,
+      "total_references": 27,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 1,
+        "unclear_timing": 2
+      },
+      "contamination_score": 17.7
+    },
+    {
+      "openalex_id": "W3103789002",
+      "doi": "https://doi.org/10.1016/j.eclinm.2020.100645",
+      "title": "Randomized double-blinded placebo-controlled trial of hydroxychloroquine with or without azithromycin for virologic cure of non-severe Covid-19",
+      "year": 2020,
+      "cited_by_count": 73,
+      "total_references": 30,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 14,
+      "level2_retraction_hits": 15,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 16,
+        "post_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 36.9
+    },
+    {
+      "openalex_id": "W3121596699",
+      "doi": "https://doi.org/10.1093/ofid/ofab358",
+      "title": "Retracted: Meta-analysis of Randomized Trials of Ivermectin to Treat SARS-CoV-2 Infection",
+      "year": 2021,
+      "cited_by_count": 73,
+      "total_references": 64,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "predates_retraction": 12,
+        "post_retraction": 3
+      },
+      "contamination_score": 17.8
+    },
+    {
+      "openalex_id": "W3084639106",
+      "doi": "https://doi.org/10.1097/ccm.0000000000004572",
+      "title": "Guiding Principles for the Conduct of Observational Critical Care Research for Coronavirus Disease 2019 Pandemics and Beyond: The Society of Critical Care Medicine Discovery Viral Infection and Respiratory Illness Universal Study Registry",
+      "year": 2020,
+      "cited_by_count": 72,
+      "total_references": 23,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1
+      },
+      "contamination_score": 15.7
+    },
+    {
+      "openalex_id": "W3214754805",
+      "doi": "https://doi.org/10.1001/jamaoncol.2021.6199",
+      "title": "Time-Dependent COVID-19 Mortality in Patients With Cancer",
+      "year": 2021,
+      "cited_by_count": 72,
+      "total_references": 39,
+      "level1_retractions": 1,
+      "level1_concerns": 1,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 9,
+        "unclear_timing": 4
+      },
+      "contamination_score": 27.6
+    },
+    {
+      "openalex_id": "W3159981122",
+      "doi": "https://doi.org/10.1136/bmj.n1038",
+      "title": "Use of repurposed and adjuvant drugs in hospital patients with covid-19: multinational network cohort study",
+      "year": 2021,
+      "cited_by_count": 71,
+      "total_references": 37,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 8,
+        "post_retraction": 1
+      },
+      "contamination_score": 19.8
+    },
+    {
+      "openalex_id": "W3101805290",
+      "doi": "https://doi.org/10.7554/elife.62529",
+      "title": "Journal policies and editors\u2019 opinions on peer review",
+      "year": 2020,
+      "cited_by_count": 69,
+      "total_references": 55,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 8,
+      "status_breakdown": {
+        "post_retraction": 8
+      },
+      "contamination_score": 26.2
+    },
+    {
+      "openalex_id": "W3111722173",
+      "doi": null,
+      "title": "The Danger of Misinformation in the COVID-19 Crisis.",
+      "year": 2020,
+      "cited_by_count": 67,
+      "total_references": 6,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 2,
+        "post_retraction": 1
+      },
+      "contamination_score": 52.0
+    },
+    {
+      "openalex_id": "W3159002974",
+      "doi": "https://doi.org/10.3389/fphar.2021.584940",
+      "title": "The Rise and Fall of Chloroquine/Hydroxychloroquine as Compassionate Therapy of COVID-19",
+      "year": 2021,
+      "cited_by_count": 67,
+      "total_references": 61,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 16,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "predates_retraction": 14,
+        "post_retraction": 5
+      },
+      "contamination_score": 28.2
+    },
+    {
+      "openalex_id": "W3086590814",
+      "doi": "https://doi.org/10.1016/j.atherosclerosis.2020.09.008",
+      "title": "Managing hyperlipidaemia in patients with COVID-19 and during its pandemic: An expert panel position statement from HEART UK",
+      "year": 2020,
+      "cited_by_count": 66,
+      "total_references": 168,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 12,
+        "unclear_timing": 3
+      },
+      "contamination_score": 7.0
+    },
+    {
+      "openalex_id": "W3103592382",
+      "doi": "https://doi.org/10.3389/fphar.2020.584956",
+      "title": "A Review of Treatment of Coronavirus Disease 2019 (COVID-19): Therapeutic Repurposing and Unmet Clinical Needs",
+      "year": 2020,
+      "cited_by_count": 64,
+      "total_references": 86,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 12,
+        "post_retraction": 2,
+        "unclear_timing": 2
+      },
+      "contamination_score": 15.2
+    },
+    {
+      "openalex_id": "W3165599586",
+      "doi": "https://doi.org/10.1016/j.cjca.2021.05.009",
+      "title": "Challenges and Lessons Learned From COVID-19 Trials: Should We Be Doing Clinical Trials Differently?",
+      "year": 2021,
+      "cited_by_count": 63,
+      "total_references": 86,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 22,
+      "level2_retraction_hits": 33,
+      "post_retraction_count": 14,
+      "status_breakdown": {
+        "post_retraction": 14,
+        "predates_retraction": 18,
+        "unclear_timing": 2
+      },
+      "contamination_score": 31.9
+    },
+    {
+      "openalex_id": "W3084141691",
+      "doi": "https://doi.org/10.1038/s41579-020-00441-3",
+      "title": "Prospects for SARS-CoV-2 diagnostics, therapeutics and vaccines in Africa",
+      "year": 2020,
+      "cited_by_count": 62,
+      "total_references": 158,
+      "level1_retractions": 2,
+      "level1_concerns": 1,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 10,
+        "post_retraction": 5
+      },
+      "contamination_score": 7.1
+    },
+    {
+      "openalex_id": "W3094438951",
+      "doi": "https://doi.org/10.3389/fphar.2020.582154",
+      "title": "Utilisation, Availability and Price Changes of Medicines and Protection Equipment for COVID-19 Among Selected Regions in India: Findings and Implications",
+      "year": 2021,
+      "cited_by_count": 62,
+      "total_references": 121,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 24,
+      "level2_retraction_hits": 27,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 23,
+        "post_retraction": 5,
+        "unclear_timing": 2
+      },
+      "contamination_score": 15.4
+    },
+    {
+      "openalex_id": "W3134770594",
+      "doi": "https://doi.org/10.7717/peerj.10927",
+      "title": "Publication rate and citation counts for preprints released during the COVID-19 pandemic: the good, the bad and the ugly",
+      "year": 2021,
+      "cited_by_count": 62,
+      "total_references": 23,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 1,
+        "predates_retraction": 3
+      },
+      "contamination_score": 22.0
+    },
+    {
+      "openalex_id": "W3092807007",
+      "doi": "https://doi.org/10.1021/acsptsci.0c00131",
+      "title": "Virtual and In Vitro Antiviral Screening Revive Therapeutic Drugs for COVID-19",
+      "year": 2020,
+      "cited_by_count": 60,
+      "total_references": 65,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 10
+      },
+      "contamination_score": 11.7
+    },
+    {
+      "openalex_id": "W3107156107",
+      "doi": "https://doi.org/10.3390/jcm9113777",
+      "title": "Drug Repurposing Approaches to Combating Viral Infections",
+      "year": 2020,
+      "cited_by_count": 59,
+      "total_references": 82,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 5,
+        "predates_retraction": 5
+      },
+      "contamination_score": 11.7
+    },
+    {
+      "openalex_id": "W4297252449",
+      "doi": "https://doi.org/10.1016/s2589-7500(22)00147-9",
+      "title": "Data capture and sharing in the COVID-19 pandemic: a cause for concern",
+      "year": 2022,
+      "cited_by_count": 59,
+      "total_references": 81,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 8,
+      "status_breakdown": {
+        "post_retraction": 8,
+        "predates_retraction": 5,
+        "unclear_timing": 2
+      },
+      "contamination_score": 19.6
+    },
+    {
+      "openalex_id": "W4311451747",
+      "doi": "https://doi.org/10.1016/s2213-2600(22)00412-x",
+      "title": "Favipiravir in patients hospitalised with COVID-19 (PIONEER trial): a multicentre, open-label, phase 3, randomised controlled trial of early intervention versus standard care",
+      "year": 2022,
+      "cited_by_count": 58,
+      "total_references": 33,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "unclear_timing": 1
+      },
+      "contamination_score": 19.8
+    },
+    {
+      "openalex_id": "W3113080841",
+      "doi": "https://doi.org/10.1016/j.sintl.2020.100073",
+      "title": "\u201cUpdate vision on COVID-19: Structure, immune pathogenesis, treatment and safety assessment\u201d",
+      "year": 2020,
+      "cited_by_count": 57,
+      "total_references": 63,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 10,
+        "unclear_timing": 3
+      },
+      "contamination_score": 17.9
+    },
+    {
+      "openalex_id": "W3186102380",
+      "doi": "https://doi.org/10.1002/jhet.4349",
+      "title": "Heterocyclic compounds as antiviral drugs: Synthesis, structure\u2013activity relationship and traditional applications",
+      "year": 2021,
+      "cited_by_count": 57,
+      "total_references": 234,
+      "level1_retractions": 3,
+      "level1_concerns": 2,
+      "level2_intermediaries": 26,
+      "level2_retraction_hits": 23,
+      "post_retraction_count": 10,
+      "status_breakdown": {
+        "predates_retraction": 24,
+        "post_retraction": 11
+      },
+      "contamination_score": 10.5
+    },
+    {
+      "openalex_id": "W3195581903",
+      "doi": "https://doi.org/10.1016/j.compeleceng.2021.107356",
+      "title": "Quantum inspired meta-heuristic approach for optimization of genetic algorithm",
+      "year": 2021,
+      "cited_by_count": 57,
+      "total_references": 24,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 1
+      },
+      "contamination_score": 20.0
+    },
+    {
+      "openalex_id": "W3159755929",
+      "doi": "https://doi.org/10.2217/cer-2020-0228",
+      "title": "Organized structure of real-world evidence best practices: moving from fragmented recommendations to comprehensive guidance",
+      "year": 2021,
+      "cited_by_count": 56,
+      "total_references": 35,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 20.6
+    },
+    {
+      "openalex_id": "W3093771787",
+      "doi": "https://doi.org/10.1136/rmdopen-2020-001323",
+      "title": "Controversies over hydroxychloroquine in the prevention of SARS-CoV-2 infection put rheumatologists on the frontline",
+      "year": 2020,
+      "cited_by_count": 55,
+      "total_references": 35,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 8,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 9,
+        "post_retraction": 1,
+        "unclear_timing": 2
+      },
+      "contamination_score": 25.8
+    },
+    {
+      "openalex_id": "W3095123966",
+      "doi": "https://doi.org/10.1007/s11019-020-09984-x",
+      "title": "Back to WHAT? The role of research ethics in pandemic times",
+      "year": 2020,
+      "cited_by_count": 55,
+      "total_references": 65,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 7.0
+    },
+    {
+      "openalex_id": "W3141674110",
+      "doi": "https://doi.org/10.1186/s12985-021-01526-y",
+      "title": "Precision therapeutic targets for COVID-19",
+      "year": 2021,
+      "cited_by_count": 55,
+      "total_references": 233,
+      "level1_retractions": 1,
+      "level1_concerns": 1,
+      "level2_intermediaries": 36,
+      "level2_retraction_hits": 31,
+      "post_retraction_count": 6,
+      "status_breakdown": {
+        "post_retraction": 7,
+        "predates_retraction": 30,
+        "unclear_timing": 9
+      },
+      "contamination_score": 10.2
+    },
+    {
+      "openalex_id": "W3090484741",
+      "doi": "https://doi.org/10.12688/f1000research.26707.2",
+      "title": "The worldwide clinical trial research response to the COVID-19 pandemic - the first 100 days",
+      "year": 2020,
+      "cited_by_count": 54,
+      "total_references": 20,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 3
+      },
+      "contamination_score": 30.0
+    },
+    {
+      "openalex_id": "W4282823329",
+      "doi": "https://doi.org/10.1073/pnas.2119086119",
+      "title": "Dynamics of cross-platform attention to retracted papers",
+      "year": 2022,
+      "cited_by_count": 54,
+      "total_references": 64,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 32,
+      "post_retraction_count": 33,
+      "status_breakdown": {
+        "post_retraction": 36,
+        "predates_retraction": 1
+      },
+      "contamination_score": 72.0
+    },
+    {
+      "openalex_id": "W3083997711",
+      "doi": "https://doi.org/10.3390/biology9090280",
+      "title": "Factors Associated with Increased Morbidity and Mortality of Obese and Overweight COVID-19 Patients",
+      "year": 2020,
+      "cited_by_count": 53,
+      "total_references": 164,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 19,
+      "level2_retraction_hits": 14,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "post_retraction": 6,
+        "predates_retraction": 14,
+        "unclear_timing": 3
+      },
+      "contamination_score": 8.5
+    },
+    {
+      "openalex_id": "W3195144758",
+      "doi": "https://doi.org/10.1177/20539517211025545",
+      "title": "Data deprivations, data gaps and digital divides: Lessons from the COVID-19 pandemic",
+      "year": 2021,
+      "cited_by_count": 53,
+      "total_references": 62,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 2
+      },
+      "contamination_score": 6.7
+    },
+    {
+      "openalex_id": "W3162677054",
+      "doi": "https://doi.org/10.1002/acn3.51320",
+      "title": "Artificial intelligence extension of the OSCAR\u2010IB criteria",
+      "year": 2021,
+      "cited_by_count": 52,
+      "total_references": 105,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 6.9
+    },
+    {
+      "openalex_id": "W3086659573",
+      "doi": "https://doi.org/10.1016/j.reumae.2020.08.001",
+      "title": "SARS-CoV-2 (COVID-19) in patients with some degree of immunosuppression",
+      "year": 2020,
+      "cited_by_count": 51,
+      "total_references": 175,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 3,
+        "predates_retraction": 10
+      },
+      "contamination_score": 4.6
+    },
+    {
+      "openalex_id": "W4212882925",
+      "doi": "https://doi.org/10.1002/mco2.115",
+      "title": "COVID\u201019: A systematic review and update on prevention, diagnosis, and treatment",
+      "year": 2022,
+      "cited_by_count": 51,
+      "total_references": 443,
+      "level1_retractions": 3,
+      "level1_concerns": 2,
+      "level2_intermediaries": 77,
+      "level2_retraction_hits": 51,
+      "post_retraction_count": 11,
+      "status_breakdown": {
+        "post_retraction": 23,
+        "predates_retraction": 64,
+        "unclear_timing": 11
+      },
+      "contamination_score": 10.9
+    },
+    {
+      "openalex_id": "W4304183885",
+      "doi": "https://doi.org/10.1016/j.jval.2022.09.001",
+      "title": "HARmonized Protocol Template to Enhance Reproducibility of Hypothesis Evaluating Real-World Evidence Studies on Treatment Effects: A Good Practices Report of a Joint ISPE/ISPOR Task Force",
+      "year": 2022,
+      "cited_by_count": 50,
+      "total_references": 42,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "post_retraction": 5
+      },
+      "contamination_score": 20.0
+    },
+    {
+      "openalex_id": "W3095352685",
+      "doi": "https://doi.org/10.1016/j.ijid.2020.10.098",
+      "title": "COVID-19 hospital outbreaks: Protecting healthcare workers to protect frail patients. An Italian observational cohort study",
+      "year": 2020,
+      "cited_by_count": 49,
+      "total_references": 20,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 24.7
+    },
+    {
+      "openalex_id": "W3169184193",
+      "doi": "https://doi.org/10.1038/s41592-021-01168-6",
+      "title": "Molecular omics resources should require sex annotation: a call for action",
+      "year": 2021,
+      "cited_by_count": 49,
+      "total_references": 43,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 3
+      },
+      "contamination_score": 17.7
+    },
+    {
+      "openalex_id": "W4285601445",
+      "doi": "https://doi.org/10.1016/j.jclinepi.2022.07.006",
+      "title": "Experts identified warning signs of fraudulent research: a qualitative study to inform a screening tool",
+      "year": 2022,
+      "cited_by_count": 49,
+      "total_references": 37,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 12,
+      "status_breakdown": {
+        "post_retraction": 12,
+        "predates_retraction": 2
+      },
+      "contamination_score": 47.6
+    },
+    {
+      "openalex_id": "W3102025788",
+      "doi": "https://doi.org/10.1007/s11019-020-09990-z",
+      "title": "Optimizing peer review to minimize the risk of retracting COVID-19-related literature",
+      "year": 2020,
+      "cited_by_count": 48,
+      "total_references": 50,
+      "level1_retractions": 4,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 2,
+        "unclear_timing": 2
+      },
+      "contamination_score": 32.5
+    },
+    {
+      "openalex_id": "W3165476331",
+      "doi": "https://doi.org/10.1183/13993003.00752-2021",
+      "title": "Azithromycin and hydroxychloroquine in hospitalised patients with confirmed COVID-19: a randomised double-blinded placebo-controlled trial",
+      "year": 2021,
+      "cited_by_count": 48,
+      "total_references": 41,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 7
+      },
+      "contamination_score": 15.6
+    },
+    {
+      "openalex_id": "W3210833014",
+      "doi": "https://doi.org/10.1371/journal.pone.0258935",
+      "title": "Inconsistent and incomplete retraction of published research: A cross-sectional study on Covid-19 retractions and recommendations to mitigate risks for research, policy and practice",
+      "year": 2021,
+      "cited_by_count": 48,
+      "total_references": 121,
+      "level1_retractions": 37,
+      "level1_concerns": 0,
+      "level2_intermediaries": 29,
+      "level2_retraction_hits": 112,
+      "post_retraction_count": 130,
+      "status_breakdown": {
+        "post_retraction": 134,
+        "unclear_timing": 12,
+        "predates_retraction": 7
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3141812064",
+      "doi": "https://doi.org/10.1007/s00508-021-01851-w",
+      "title": "Real-world evidence and product development: Opportunities, challenges and risk mitigation",
+      "year": 2021,
+      "cited_by_count": 47,
+      "total_references": 25,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 4
+      },
+      "contamination_score": 22.5
+    },
+    {
+      "openalex_id": "W4255891823",
+      "doi": "https://doi.org/10.12688/f1000research.26707.1",
+      "title": "The worldwide clinical trial research response to the COVID-19 pandemic - the first 100 days",
+      "year": 2020,
+      "cited_by_count": 46,
+      "total_references": 22,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 3
+      },
+      "contamination_score": 27.3
+    },
+    {
+      "openalex_id": "W3083150549",
+      "doi": "https://doi.org/10.21292/2078-5658-2020-17-4-14-22",
+      "title": "Cardiovascular complications of COVID-19",
+      "year": 2020,
+      "cited_by_count": 45,
+      "total_references": 37,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 2
+      },
+      "contamination_score": 18.4
+    },
+    {
+      "openalex_id": "W4382237512",
+      "doi": "https://doi.org/10.1007/978-3-031-27789-4",
+      "title": "Managing Infodemics in the 21st Century",
+      "year": 2023,
+      "cited_by_count": 45,
+      "total_references": 229,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 2
+      },
+      "contamination_score": 2.6
+    },
+    {
+      "openalex_id": "W3126834053",
+      "doi": "https://doi.org/10.1161/atvbaha.120.315551",
+      "title": "Beneficial Effect of Statins in COVID-19\u2013Related Outcomes\u2014Brief Report",
+      "year": 2021,
+      "cited_by_count": 44,
+      "total_references": 27,
+      "level1_retractions": 2,
+      "level1_concerns": 1,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "unclear_timing": 1,
+        "post_retraction": 2,
+        "predates_retraction": 2
+      },
+      "contamination_score": 30.7
+    },
+    {
+      "openalex_id": "W4283716984",
+      "doi": "https://doi.org/10.1016/j.jclinepi.2022.06.015",
+      "title": "Retracted randomized controlled trials were cited and not corrected in systematic reviews and clinical practice guidelines",
+      "year": 2022,
+      "cited_by_count": 44,
+      "total_references": 30,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 32,
+      "post_retraction_count": 30,
+      "status_breakdown": {
+        "post_retraction": 35,
+        "predates_retraction": 5
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W4293070384",
+      "doi": "https://doi.org/10.1158/1055-9965.epi-22-0495",
+      "title": "The Timing, the Treatment, the Question: Comparison of Epidemiologic Approaches to Minimize Immortal Time Bias in Real-World Data Using a Surgical Oncology Example",
+      "year": 2022,
+      "cited_by_count": 44,
+      "total_references": 54,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "unclear_timing": 2
+      },
+      "contamination_score": 19.7
+    },
+    {
+      "openalex_id": "W3106785693",
+      "doi": "https://doi.org/10.3390/tropicalmed5040180",
+      "title": "Efficacy and Safety of Lopinavir/Ritonavir for Treatment of COVID-19: A Systematic Review and Meta-Analysis",
+      "year": 2020,
+      "cited_by_count": 43,
+      "total_references": 46,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 7,
+        "unclear_timing": 2
+      },
+      "contamination_score": 22.9
+    },
+    {
+      "openalex_id": "W3111991481",
+      "doi": "https://doi.org/10.1080/0886022x.2020.1853571",
+      "title": "Clinical features and outcome of maintenance hemodialysis patients with COVID-19 from a tertiary nephrology care center in Romania",
+      "year": 2020,
+      "cited_by_count": 43,
+      "total_references": 38,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 7
+      },
+      "contamination_score": 16.8
+    },
+    {
+      "openalex_id": "W3145025371",
+      "doi": "https://doi.org/10.3390/idr13020029",
+      "title": "COVID-19 Treatment Guidelines: Do They Really Reflect Best Medical Practices to Manage the Pandemic?",
+      "year": 2021,
+      "cited_by_count": 43,
+      "total_references": 121,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 20,
+      "level2_retraction_hits": 22,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 21,
+        "post_retraction": 1,
+        "unclear_timing": 3
+      },
+      "contamination_score": 11.6
+    },
+    {
+      "openalex_id": "W3152328473",
+      "doi": "https://doi.org/10.1016/j.cmi.2021.03.005",
+      "title": "Hydroxychloroquine in mild-to-moderate coronavirus disease 2019: a placebo-controlled double blind trial",
+      "year": 2021,
+      "cited_by_count": 43,
+      "total_references": 28,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 10,
+        "post_retraction": 1
+      },
+      "contamination_score": 30.0
+    },
+    {
+      "openalex_id": "W4224048259",
+      "doi": "https://doi.org/10.1371/journal.pone.0265995",
+      "title": "Health and science-related disinformation on COVID-19: A content analysis of hoaxes identified by fact-checkers in Spain",
+      "year": 2022,
+      "cited_by_count": 43,
+      "total_references": 42,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 20.0
+    },
+    {
+      "openalex_id": "W4229004919",
+      "doi": "https://doi.org/10.3389/fimmu.2022.879516",
+      "title": "Cardiovascular Involvement in Sj\u00f6gren\u2019s Syndrome",
+      "year": 2022,
+      "cited_by_count": 41,
+      "total_references": 182,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 8
+      },
+      "contamination_score": 5.1
+    },
+    {
+      "openalex_id": "W4283736289",
+      "doi": "https://doi.org/10.1016/j.accpm.2022.101121",
+      "title": "Upcoming and urgent challenges in critical care research based on COVID-19 pandemic experience",
+      "year": 2022,
+      "cited_by_count": 41,
+      "total_references": 116,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 24,
+      "post_retraction_count": 7,
+      "status_breakdown": {
+        "post_retraction": 7,
+        "predates_retraction": 13,
+        "unclear_timing": 6
+      },
+      "contamination_score": 16.2
+    },
+    {
+      "openalex_id": "W3108964328",
+      "doi": "https://doi.org/10.1016/j.eclinm.2020.100652",
+      "title": "The \u201csex gap\u201d in COVID-19 trials: a scoping review",
+      "year": 2020,
+      "cited_by_count": 39,
+      "total_references": 79,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 14,
+      "level2_retraction_hits": 12,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 17,
+        "post_retraction": 1
+      },
+      "contamination_score": 12.9
+    },
+    {
+      "openalex_id": "W3092604702",
+      "doi": "https://doi.org/10.1136/medethics-2020-106639",
+      "title": "Frauds in scientific research and how to possibly overcome them",
+      "year": 2020,
+      "cited_by_count": 38,
+      "total_references": 20,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "unclear_timing": 1,
+        "predates_retraction": 1
+      },
+      "contamination_score": 28.6
+    },
+    {
+      "openalex_id": "W3111773102",
+      "doi": "https://doi.org/10.1073/pnas.2016877118",
+      "title": "A data-driven approach to identify risk profiles and protective drugs in COVID-19",
+      "year": 2020,
+      "cited_by_count": 37,
+      "total_references": 43,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 4,
+        "unclear_timing": 3
+      },
+      "contamination_score": 17.3
+    },
+    {
+      "openalex_id": "W3179709962",
+      "doi": "https://doi.org/10.1080/14728222.2021.1952987",
+      "title": "Drugs that offer the potential to reduce hospitalization and mortality from SARS-CoV-2 infection: The possible role of the sigma-1 receptor and autophagy",
+      "year": 2021,
+      "cited_by_count": 37,
+      "total_references": 192,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 26,
+      "level2_retraction_hits": 25,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 7,
+        "predates_retraction": 22,
+        "unclear_timing": 1
+      },
+      "contamination_score": 8.9
+    },
+    {
+      "openalex_id": "W3193432027",
+      "doi": "https://doi.org/10.1039/d1tb01316e",
+      "title": "Nanomedicine as a promising strategy for the theranostics of infectious diseases",
+      "year": 2021,
+      "cited_by_count": 37,
+      "total_references": 290,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 24,
+      "level2_retraction_hits": 25,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "predates_retraction": 24,
+        "post_retraction": 5,
+        "unclear_timing": 2
+      },
+      "contamination_score": 6.5
+    },
+    {
+      "openalex_id": "W4229072457",
+      "doi": "https://doi.org/10.1016/j.lana.2022.100268",
+      "title": "Hydroxychloroquine for COVID19: The curtains close on a comedy of errors",
+      "year": 2022,
+      "cited_by_count": 37,
+      "total_references": 13,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 7
+      },
+      "contamination_score": 45.2
+    },
+    {
+      "openalex_id": "W3092417613",
+      "doi": "https://doi.org/10.2337/dci20-0062",
+      "title": "Reduced COVID-19 Mortality With Sitagliptin Treatment? Weighing the Dissemination of Potentially Lifesaving Findings Against the Assurance of High Scientific Standards",
+      "year": 2020,
+      "cited_by_count": 34,
+      "total_references": 24,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 30.0
+    },
+    {
+      "openalex_id": "W3087274027",
+      "doi": "https://doi.org/10.1016/j.jaut.2020.102545",
+      "title": "Prevalence of COVID infections in a population of rheumatic patients from Lombardy and Marche treated with biological drugs or small molecules: A multicentre retrospective study",
+      "year": 2020,
+      "cited_by_count": 33,
+      "total_references": 31,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 5,
+        "post_retraction": 1
+      },
+      "contamination_score": 20.6
+    },
+    {
+      "openalex_id": "W3085431035",
+      "doi": "https://doi.org/10.1002/rmv.2168",
+      "title": "SARS\u2010CoV\u20102: Mechanism of infection and emerging technologies for future prospects",
+      "year": 2020,
+      "cited_by_count": 32,
+      "total_references": 160,
+      "level1_retractions": 2,
+      "level1_concerns": 1,
+      "level2_intermediaries": 18,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 18,
+        "post_retraction": 1,
+        "unclear_timing": 4
+      },
+      "contamination_score": 7.4
+    },
+    {
+      "openalex_id": "W4306973248",
+      "doi": "https://doi.org/10.25259/sni_377_2022",
+      "title": "The pharmaceutical industry is dangerous to health. Further proof with COVID-19",
+      "year": 2022,
+      "cited_by_count": 21,
+      "total_references": 111,
+      "level1_retractions": 2,
+      "level1_concerns": 1,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "post_retraction": 8,
+        "predates_retraction": 9
+      },
+      "contamination_score": 13.0
+    },
+    {
+      "openalex_id": "W3165859506",
+      "doi": "https://doi.org/10.1177/15562646211018916",
+      "title": "Towards a Research Agenda for Promoting Responsible Research Practices",
+      "year": 2021,
+      "cited_by_count": 60,
+      "total_references": 41,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1
+      },
+      "contamination_score": 8.8
+    },
+    {
+      "openalex_id": "W3112824901",
+      "doi": "https://doi.org/10.1007/s40268-020-00333-0",
+      "title": "Recommendations for Dosing of Repurposed COVID-19 Medications in Patients with Renal and Hepatic Impairment",
+      "year": 2020,
+      "cited_by_count": 50,
+      "total_references": 74,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 3,
+        "unclear_timing": 4
+      },
+      "contamination_score": 10.9
+    },
+    {
+      "openalex_id": "W3125380655",
+      "doi": "https://doi.org/10.1016/j.biopha.2021.111330",
+      "title": "Effective drugs used to combat SARS-CoV-2 infection and the current status of vaccines",
+      "year": 2021,
+      "cited_by_count": 49,
+      "total_references": 130,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 25,
+      "level2_retraction_hits": 21,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 19,
+        "post_retraction": 6,
+        "unclear_timing": 3
+      },
+      "contamination_score": 13.2
+    },
+    {
+      "openalex_id": "W3199453588",
+      "doi": "https://doi.org/10.1002/cpt.2410",
+      "title": "Evolving Acceptance and Use of RWE for Regulatory Decision Making on the Benefit/Risk Assessment of a Drug in Japan",
+      "year": 2021,
+      "cited_by_count": 48,
+      "total_references": 12,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1
+      },
+      "contamination_score": 30.0
+    },
+    {
+      "openalex_id": "W3104997169",
+      "doi": "https://doi.org/10.1080/07391102.2020.1847197",
+      "title": "Inhibitory potential of repurposed drugs against the SARS-CoV-2 main protease: a computational-aided approach",
+      "year": 2020,
+      "cited_by_count": 47,
+      "total_references": 61,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 6
+      },
+      "contamination_score": 10.8
+    },
+    {
+      "openalex_id": "W3093906624",
+      "doi": "https://doi.org/10.1097/md.0000000000022849",
+      "title": "The COVID-19 research landscape",
+      "year": 2020,
+      "cited_by_count": 43,
+      "total_references": 47,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 2,
+        "predates_retraction": 3
+      },
+      "contamination_score": 11.3
+    },
+    {
+      "openalex_id": "W3165854524",
+      "doi": "https://doi.org/10.1038/s41598-021-90701-w",
+      "title": "Viral fibrotic scoring and drug screen based on MAPK activity uncovers EGFR as a key regulator of COVID-19 fibrosis",
+      "year": 2021,
+      "cited_by_count": 43,
+      "total_references": 65,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 6
+      },
+      "contamination_score": 10.3
+    },
+    {
+      "openalex_id": "W4225648129",
+      "doi": "https://doi.org/10.1080/15548627.2021.1995152",
+      "title": "The polymorphism L412F in TLR3 inhibits autophagy and is a marker of severe COVID-19 in males",
+      "year": 2021,
+      "cited_by_count": 43,
+      "total_references": 51,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 16,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 7,
+        "predates_retraction": 15,
+        "unclear_timing": 1
+      },
+      "contamination_score": 27.7
+    },
+    {
+      "openalex_id": "W3106511425",
+      "doi": "https://doi.org/10.1111/tri.13788",
+      "title": "COVID\u201019 and education: restructuring after the pandemic",
+      "year": 2020,
+      "cited_by_count": 42,
+      "total_references": 22,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 23,
+      "post_retraction_count": 16,
+      "status_breakdown": {
+        "post_retraction": 17,
+        "predates_retraction": 2,
+        "unclear_timing": 7
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3128401038",
+      "doi": "https://doi.org/10.1002/cpt.2185",
+      "title": "Real\u2010World Evidence for Assessing Pharmaceutical Treatments in the Context of COVID\u201019",
+      "year": 2021,
+      "cited_by_count": 42,
+      "total_references": 61,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 7,
+        "unclear_timing": 1
+      },
+      "contamination_score": 13.3
+    },
+    {
+      "openalex_id": "W3103027218",
+      "doi": "https://doi.org/10.2196/24550",
+      "title": "Tweets by People With Arthritis During the COVID-19 Pandemic: Content and Sentiment Analysis",
+      "year": 2020,
+      "cited_by_count": 41,
+      "total_references": 54,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 6,
+        "unclear_timing": 1
+      },
+      "contamination_score": 12.1
+    },
+    {
+      "openalex_id": "W3118280195",
+      "doi": "https://doi.org/10.1007/s10730-020-09431-7",
+      "title": "Utilitarian Principlism as a Framework for Crisis Healthcare Ethics",
+      "year": 2021,
+      "cited_by_count": 41,
+      "total_references": 39,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 4,
+        "post_retraction": 1
+      },
+      "contamination_score": 15.4
+    },
+    {
+      "openalex_id": "W3167819168",
+      "doi": "https://doi.org/10.9778/cmajo.20210069",
+      "title": "Assessing the efficacy and safety of hydroxychloroquine as outpatient treatment of COVID-19: a randomized controlled trial",
+      "year": 2021,
+      "cited_by_count": 41,
+      "total_references": 41,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 16,
+        "post_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 25.7
+    },
+    {
+      "openalex_id": "W3187761274",
+      "doi": "https://doi.org/10.1038/s41556-021-00721-x",
+      "title": "Studying SARS-CoV-2 infectivity and therapeutic responses with complex organoids",
+      "year": 2021,
+      "cited_by_count": 41,
+      "total_references": 169,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 20,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 8,
+        "predates_retraction": 15,
+        "unclear_timing": 2
+      },
+      "contamination_score": 7.4
+    },
+    {
+      "openalex_id": "W3165344486",
+      "doi": "https://doi.org/10.1016/j.puhe.2021.05.006",
+      "title": "COVID-19 survey burden for health care workers: literature review and audit",
+      "year": 2021,
+      "cited_by_count": 40,
+      "total_references": 16,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 47.5
+    },
+    {
+      "openalex_id": "W3185195079",
+      "doi": "https://doi.org/10.1136/bmjopen-2020-047347",
+      "title": "Predicting mortality of individual patients with COVID-19: a multicentre Dutch cohort",
+      "year": 2021,
+      "cited_by_count": 40,
+      "total_references": 35,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 20.6
+    },
+    {
+      "openalex_id": "W3119841950",
+      "doi": "https://doi.org/10.3390/molecules26020448",
+      "title": "Natural and Nature-Derived Products Targeting Human Coronaviruses",
+      "year": 2021,
+      "cited_by_count": 39,
+      "total_references": 209,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 18,
+      "level2_retraction_hits": 18,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 19
+      },
+      "contamination_score": 6.1
+    },
+    {
+      "openalex_id": "W3160597358",
+      "doi": "https://doi.org/10.1016/j.imr.2021.100731",
+      "title": "Communication vs evidence: What hinders the outreach of science during an infodemic? A narrative review",
+      "year": 2021,
+      "cited_by_count": 38,
+      "total_references": 96,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 1
+      },
+      "contamination_score": 6.7
+    },
+    {
+      "openalex_id": "W4311211691",
+      "doi": "https://doi.org/10.1186/s12985-022-01935-7",
+      "title": "Therapeutic and diagnostic applications of nanoparticles in the management of COVID-19: a comprehensive overview",
+      "year": 2022,
+      "cited_by_count": 37,
+      "total_references": 209,
+      "level1_retractions": 3,
+      "level1_concerns": 1,
+      "level2_intermediaries": 39,
+      "level2_retraction_hits": 35,
+      "post_retraction_count": 9,
+      "status_breakdown": {
+        "post_retraction": 15,
+        "predates_retraction": 41,
+        "unclear_timing": 4
+      },
+      "contamination_score": 16.2
+    },
+    {
+      "openalex_id": "W3097209894",
+      "doi": "https://doi.org/10.3324/haematol.2020.255398",
+      "title": "COVID-19 and sickle cell disease",
+      "year": 2020,
+      "cited_by_count": 36,
+      "total_references": 21,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 2
+      },
+      "contamination_score": 19.7
+    },
+    {
+      "openalex_id": "W3109015729",
+      "doi": "https://doi.org/10.2196/24514",
+      "title": "Research Output and International Cooperation Among Countries During the COVID-19 Pandemic: Scientometric Analysis",
+      "year": 2020,
+      "cited_by_count": 35,
+      "total_references": 19,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 42.7
+    },
+    {
+      "openalex_id": "W3090306614",
+      "doi": "https://doi.org/10.1007/s12250-020-00297-0",
+      "title": "COVID-19: Antiviral Agents, Antibody Development and Traditional Chinese Medicine",
+      "year": 2020,
+      "cited_by_count": 33,
+      "total_references": 86,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 4,
+        "unclear_timing": 1
+      },
+      "contamination_score": 6.3
+    },
+    {
+      "openalex_id": "W3101696034",
+      "doi": "https://doi.org/10.3389/fimmu.2020.577442",
+      "title": "Immunomodulation for Severe COVID-19 Pneumonia: The State of the Art",
+      "year": 2020,
+      "cited_by_count": 33,
+      "total_references": 114,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 9,
+        "post_retraction": 6,
+        "unclear_timing": 3
+      },
+      "contamination_score": 12.1
+    },
+    {
+      "openalex_id": "W3203643075",
+      "doi": "https://doi.org/10.31083/j.rcm2203116",
+      "title": "Early combination therapy with hydroxychloroquine and azithromycin reduces mortality in 10,429 COVID-19 outpatients",
+      "year": 2021,
+      "cited_by_count": 33,
+      "total_references": 56,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 17,
+      "level2_retraction_hits": 20,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "predates_retraction": 18,
+        "post_retraction": 3,
+        "unclear_timing": 3
+      },
+      "contamination_score": 26.9
+    },
+    {
+      "openalex_id": "W3105281758",
+      "doi": "https://doi.org/10.1007/s00203-020-02105-5",
+      "title": "Potential role of viral metagenomics as a surveillance tool for the early detection of emerging novel pathogens",
+      "year": 2020,
+      "cited_by_count": 32,
+      "total_references": 66,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 7
+      },
+      "contamination_score": 8.9
+    },
+    {
+      "openalex_id": "W3110572492",
+      "doi": "https://doi.org/10.1016/j.intimp.2020.107228",
+      "title": "Therapeutic drugs for SARS-CoV-2 treatment: Current state and perspective",
+      "year": 2020,
+      "cited_by_count": 32,
+      "total_references": 175,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 30,
+      "level2_retraction_hits": 29,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 29,
+        "post_retraction": 1,
+        "unclear_timing": 2
+      },
+      "contamination_score": 9.6
+    },
+    {
+      "openalex_id": "W4200165921",
+      "doi": "https://doi.org/10.2147/ijn.s332385",
+      "title": "Chitosan Nanoparticles for Antiviral Drug Delivery: A Novel Route for COVID-19 Treatment",
+      "year": 2021,
+      "cited_by_count": 32,
+      "total_references": 72,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 7
+      },
+      "contamination_score": 7.8
+    },
+    {
+      "openalex_id": "W3084976796",
+      "doi": "https://doi.org/10.1016/j.ejphar.2020.173548",
+      "title": "COVID-19 associated complications and potential therapeutic targets",
+      "year": 2020,
+      "cited_by_count": 31,
+      "total_references": 130,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 23,
+      "level2_retraction_hits": 20,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 21,
+        "unclear_timing": 5
+      },
+      "contamination_score": 12.8
+    },
+    {
+      "openalex_id": "W3102446254",
+      "doi": "https://doi.org/10.1016/j.bioorg.2020.104488",
+      "title": "Drug repurposing for the treatment of COVID-19: Pharmacological aspects and synthetic approaches",
+      "year": 2020,
+      "cited_by_count": 31,
+      "total_references": 306,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 24,
+      "level2_retraction_hits": 21,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 23,
+        "post_retraction": 2,
+        "unclear_timing": 3
+      },
+      "contamination_score": 5.8
+    },
+    {
+      "openalex_id": "W3114590155",
+      "doi": "https://doi.org/10.3390/molecules26010175",
+      "title": "Nanomedicine Reformulation of Chloroquine and Hydroxychloroquine",
+      "year": 2020,
+      "cited_by_count": 31,
+      "total_references": 105,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 2
+      },
+      "contamination_score": 5.1
+    },
+    {
+      "openalex_id": "W3123880265",
+      "doi": "https://doi.org/10.1080/07391102.2020.1871073",
+      "title": "Identification of 1,2,3-triazole-phthalimide derivatives as potential drugs against COVID-19: a virtual screening, docking and molecular dynamic study",
+      "year": 2021,
+      "cited_by_count": 31,
+      "total_references": 74,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 7.0
+    },
+    {
+      "openalex_id": "W3135596348",
+      "doi": "https://doi.org/10.1016/j.arbres.2021.02.021",
+      "title": "Characteristics and Risk Factors Associated With Mortality in a Multicenter Spanish Cohort of Patients With COVID-19 Pneumonia",
+      "year": 2021,
+      "cited_by_count": 31,
+      "total_references": 43,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 7,
+        "post_retraction": 1,
+        "unclear_timing": 3
+      },
+      "contamination_score": 19.0
+    },
+    {
+      "openalex_id": "W3139097217",
+      "doi": "https://doi.org/10.1038/s41598-021-86110-8",
+      "title": "Mining of high throughput screening database reveals AP-1 and autophagy pathways as potential targets for COVID-19 therapeutics",
+      "year": 2021,
+      "cited_by_count": 31,
+      "total_references": 71,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 13,
+        "post_retraction": 1
+      },
+      "contamination_score": 12.4
+    },
+    {
+      "openalex_id": "W3154371058",
+      "doi": "https://doi.org/10.1136/bmjinnov-2020-000648",
+      "title": "Applications and challenges of AI-based algorithms in the COVID-19 pandemic",
+      "year": 2021,
+      "cited_by_count": 31,
+      "total_references": 85,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 5,
+        "unclear_timing": 1
+      },
+      "contamination_score": 6.3
+    },
+    {
+      "openalex_id": "W3094308635",
+      "doi": "https://doi.org/10.1016/j.cct.2020.106189",
+      "title": "Infectious diseases epidemiology, quantitative methodology, and clinical research in the midst of the COVID-19 pandemic: Perspective from a European country",
+      "year": 2020,
+      "cited_by_count": 30,
+      "total_references": 166,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 6,
+        "predates_retraction": 5,
+        "unclear_timing": 1
+      },
+      "contamination_score": 5.6
+    },
+    {
+      "openalex_id": "W3106829986",
+      "doi": "https://doi.org/10.4269/ajtmh.20-1320",
+      "title": "The Rise and Fall of Hydroxychloroquine for the Treatment and Prevention of COVID-19",
+      "year": 2020,
+      "cited_by_count": 30,
+      "total_references": 32,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 14,
+        "post_retraction": 1
+      },
+      "contamination_score": 31.2
+    },
+    {
+      "openalex_id": "W3126722533",
+      "doi": "https://doi.org/10.23750/abm.v91i4.10877",
+      "title": "Efficacy and safety of sofosbuvir/ ledipasvir in treatment of patients with COVID-19; A randomized clinical trial.",
+      "year": 2020,
+      "cited_by_count": 30,
+      "total_references": 55,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 4,
+        "post_retraction": 2
+      },
+      "contamination_score": 17.5
+    },
+    {
+      "openalex_id": "W3144482684",
+      "doi": "https://doi.org/10.1515/cclm-2021-0367",
+      "title": "Laboratory medicine in the COVID-19 era: six lessons for the future",
+      "year": 2021,
+      "cited_by_count": 30,
+      "total_references": 76,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 21,
+      "post_retraction_count": 16,
+      "status_breakdown": {
+        "post_retraction": 17,
+        "predates_retraction": 7,
+        "unclear_timing": 8
+      },
+      "contamination_score": 38.3
+    },
+    {
+      "openalex_id": "W3154343156",
+      "doi": "https://doi.org/10.3389/fphar.2021.576093",
+      "title": "Repurposing Chloroquine Against Multiple Diseases With Special Attention to SARS-CoV-2 and Associated Toxicity",
+      "year": 2021,
+      "cited_by_count": 30,
+      "total_references": 199,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 27,
+      "level2_retraction_hits": 29,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 30,
+        "post_retraction": 5,
+        "unclear_timing": 2
+      },
+      "contamination_score": 11.5
+    },
+    {
+      "openalex_id": "W3158277584",
+      "doi": "https://doi.org/10.1007/s11192-021-03962-7",
+      "title": "Can tweets be used to detect problems early with scientific papers? A case study of three retracted COVID-19/SARS-CoV-2 papers",
+      "year": 2021,
+      "cited_by_count": 30,
+      "total_references": 50,
+      "level1_retractions": 3,
+      "level1_concerns": 1,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 28,
+      "post_retraction_count": 29,
+      "status_breakdown": {
+        "post_retraction": 35,
+        "unclear_timing": 1,
+        "predates_retraction": 1
+      },
+      "contamination_score": 92.6
+    },
+    {
+      "openalex_id": "W3159995062",
+      "doi": "https://doi.org/10.1177/00368504211016936",
+      "title": "Publications and retracted articles of COVID-19 pharmacotherapy-related research: A systematic review",
+      "year": 2021,
+      "cited_by_count": 30,
+      "total_references": 84,
+      "level1_retractions": 4,
+      "level1_concerns": 0,
+      "level2_intermediaries": 14,
+      "level2_retraction_hits": 35,
+      "post_retraction_count": 20,
+      "status_breakdown": {
+        "post_retraction": 22,
+        "unclear_timing": 7,
+        "predates_retraction": 12
+      },
+      "contamination_score": 49.4
+    },
+    {
+      "openalex_id": "W4220850412",
+      "doi": "https://doi.org/10.1590/1413-81232022273.20512021",
+      "title": "Reporting COVID-19 preprints: fast science in newspapers in the United States, the United Kingdom and Brazil",
+      "year": 2022,
+      "cited_by_count": 30,
+      "total_references": 28,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "predates_retraction": 3,
+        "post_retraction": 3,
+        "unclear_timing": 2
+      },
+      "contamination_score": 32.3
+    },
+    {
+      "openalex_id": "W3083974408",
+      "doi": "https://doi.org/10.2174/0929867327666200908113642",
+      "title": "Current Scenario and Future Prospect in the Management of COVID-19",
+      "year": 2020,
+      "cited_by_count": 29,
+      "total_references": 84,
+      "level1_retractions": 2,
+      "level1_concerns": 1,
+      "level2_intermediaries": 22,
+      "level2_retraction_hits": 15,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 19,
+        "unclear_timing": 9
+      },
+      "contamination_score": 17.0
+    },
+    {
+      "openalex_id": "W3084956728",
+      "doi": "https://doi.org/10.12659/msm.926974",
+      "title": "Intensive Care Unit Admissions During the First 3 Months of the COVID-19 Pandemic in Poland: A Single-Center, Cross-Sectional Study",
+      "year": 2020,
+      "cited_by_count": 29,
+      "total_references": 33,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 3
+      },
+      "contamination_score": 12.2
+    },
+    {
+      "openalex_id": "W3096693275",
+      "doi": "https://doi.org/10.1016/j.ejphar.2020.173717",
+      "title": "Hydroxychloroquine for the treatment and prophylaxis of COVID-19: The journey so far and the road ahead",
+      "year": 2020,
+      "cited_by_count": 29,
+      "total_references": 62,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 24,
+      "level2_retraction_hits": 22,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 26,
+        "post_retraction": 1
+      },
+      "contamination_score": 22.6
+    },
+    {
+      "openalex_id": "W3043249139",
+      "doi": "https://doi.org/10.3389/fphys.2020.587709",
+      "title": "Beta-Adrenergic Receptor Stimulation Modulates the Cellular Proarrhythmic Effects of Chloroquine and Azithromycin",
+      "year": 2020,
+      "cited_by_count": 28,
+      "total_references": 63,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 14,
+      "level2_retraction_hits": 17,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 16,
+        "unclear_timing": 2
+      },
+      "contamination_score": 18.6
+    },
+    {
+      "openalex_id": "W3092004548",
+      "doi": "https://doi.org/10.1111/eci.13428",
+      "title": "Incidence and treatment of arrhythmias secondary to coronavirus infection in humans: A systematic review",
+      "year": 2020,
+      "cited_by_count": 28,
+      "total_references": 58,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 20,
+      "level2_retraction_hits": 20,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 5,
+        "predates_retraction": 20
+      },
+      "contamination_score": 30.2
+    },
+    {
+      "openalex_id": "W3097181659",
+      "doi": "https://doi.org/10.1007/s43440-020-00175-2",
+      "title": "Favipiravir use for SARS CoV-2 infection",
+      "year": 2020,
+      "cited_by_count": 28,
+      "total_references": 31,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 2,
+        "unclear_timing": 4
+      },
+      "contamination_score": 32.5
+    },
+    {
+      "openalex_id": "W3108567562",
+      "doi": "https://doi.org/10.1007/s10875-020-00905-4",
+      "title": "N-Glycan Modification in Covid-19 Pathophysiology: In vitro Structural Changes with Limited Functional Effects",
+      "year": 2020,
+      "cited_by_count": 28,
+      "total_references": 51,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 3,
+        "unclear_timing": 1
+      },
+      "contamination_score": 16.8
+    },
+    {
+      "openalex_id": "W3179234670",
+      "doi": "https://doi.org/10.1016/j.tmaid.2021.102135",
+      "title": "Efficacy of chloroquine and hydroxychloroquine in treating COVID-19 infection: A meta-review of systematic reviews and an updated meta-analysis",
+      "year": 2021,
+      "cited_by_count": 28,
+      "total_references": 81,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 28,
+      "level2_retraction_hits": 33,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 32,
+        "post_retraction": 5
+      },
+      "contamination_score": 25.9
+    },
+    {
+      "openalex_id": "W3193690012",
+      "doi": "https://doi.org/10.1016/j.tsc.2021.100927",
+      "title": "Thinking critically through controversial issues on digital media: Dispositions and key criteria for content evaluation",
+      "year": 2021,
+      "cited_by_count": 28,
+      "total_references": 147,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1
+      },
+      "contamination_score": 2.4
+    },
+    {
+      "openalex_id": "W3202509667",
+      "doi": "https://doi.org/10.1371/journal.pone.0258064",
+      "title": "How the scientific community responded to the COVID-19 pandemic: A subject-level time-trend bibliometric analysis",
+      "year": 2021,
+      "cited_by_count": 28,
+      "total_references": 32,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 2
+      },
+      "contamination_score": 12.9
+    },
+    {
+      "openalex_id": "W3088776801",
+      "doi": "https://doi.org/10.1111/jcpt.13267",
+      "title": "Chloroquine and hydroxychloroquine for COVID\u201019: Perspectives on their failure in repurposing",
+      "year": 2020,
+      "cited_by_count": 27,
+      "total_references": 95,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 37,
+      "level2_retraction_hits": 40,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "predates_retraction": 38,
+        "post_retraction": 3,
+        "unclear_timing": 2
+      },
+      "contamination_score": 24.0
+    },
+    {
+      "openalex_id": "W3098176661",
+      "doi": "https://doi.org/10.1016/j.jsps.2020.11.003",
+      "title": "Chloroquine, hydroxychloroquine, and COVID-19: Systematic review and narrative synthesis of efficacy and safety",
+      "year": 2020,
+      "cited_by_count": 27,
+      "total_references": 125,
+      "level1_retractions": 2,
+      "level1_concerns": 1,
+      "level2_intermediaries": 28,
+      "level2_retraction_hits": 28,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 28,
+        "unclear_timing": 1
+      },
+      "contamination_score": 14.7
+    },
+    {
+      "openalex_id": "W3141051485",
+      "doi": "https://doi.org/10.1016/j.cmi.2021.03.003",
+      "title": "Methodological evaluation of bias in observational coronavirus disease 2019 studies on drug effectiveness",
+      "year": 2021,
+      "cited_by_count": 27,
+      "total_references": 51,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 1,
+        "predates_retraction": 5
+      },
+      "contamination_score": 12.0
+    },
+    {
+      "openalex_id": "W4283822734",
+      "doi": "https://doi.org/10.1007/s10805-022-09452-6",
+      "title": "Academic Integrity Perceptions Among Health-Professions\u2019 Students: A Cross-Sectional Study in The Middle East",
+      "year": 2022,
+      "cited_by_count": 27,
+      "total_references": 54,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1
+      },
+      "contamination_score": 6.7
+    },
+    {
+      "openalex_id": "W3091834589",
+      "doi": "https://doi.org/10.3389/fphar.2020.579415",
+      "title": "COVID-19 Genetic and Environmental Risk Factors: A Look at the Evidence",
+      "year": 2020,
+      "cited_by_count": 26,
+      "total_references": 146,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 16,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 13,
+        "unclear_timing": 5
+      },
+      "contamination_score": 6.6
+    },
+    {
+      "openalex_id": "W3138497991",
+      "doi": "https://doi.org/10.1002/14651858.ed000151",
+      "title": "Contested effects and chaotic policies: the 2020 story of (hydroxy) chloroquine for treating COVID-19",
+      "year": 2021,
+      "cited_by_count": 26,
+      "total_references": 26,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "predates_retraction": 7,
+        "post_retraction": 4,
+        "unclear_timing": 5
+      },
+      "contamination_score": 60.8
+    },
+    {
+      "openalex_id": "W3092451300",
+      "doi": "https://doi.org/10.1056/nejmp2022269",
+      "title": "Covid-19, Ebola, and HIV \u2014 Leveraging Lessons to Maximize Impact",
+      "year": 2020,
+      "cited_by_count": 25,
+      "total_references": 5,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 76.0
+    },
+    {
+      "openalex_id": "W3092703371",
+      "doi": "https://doi.org/10.2174/1573403x16666201014144022",
+      "title": "Cardiac Complications Attributed to Hydroxychloroquine: A Systematic Review of the Literature Pre-COVID-19",
+      "year": 2020,
+      "cited_by_count": 25,
+      "total_references": 73,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 4,
+        "unclear_timing": 1
+      },
+      "contamination_score": 7.8
+    },
+    {
+      "openalex_id": "W3100099453",
+      "doi": "https://doi.org/10.1016/j.ijantimicag.2020.106222",
+      "title": "Randomised controlled trials for COVID-19: evaluation of optimal randomisation methodologies\u2014need for data validation of the completed trials and to improve ongoing and future randomised trial designs",
+      "year": 2020,
+      "cited_by_count": 25,
+      "total_references": 68,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 15,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 13,
+        "post_retraction": 2,
+        "unclear_timing": 3
+      },
+      "contamination_score": 21.7
+    },
+    {
+      "openalex_id": "W3131650493",
+      "doi": "https://doi.org/10.1136/bmjopen-2020-046556",
+      "title": "Risk of COVID-19 hospital admission and COVID-19 mortality during the first COVID-19 wave with a special emphasis on ethnic minorities: an observational study of a single, deprived, multiethnic UK health economy",
+      "year": 2021,
+      "cited_by_count": 25,
+      "total_references": 32,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 3
+      },
+      "contamination_score": 21.7
+    },
+    {
+      "openalex_id": "W3137190587",
+      "doi": "https://doi.org/10.5334/dsj-2021-012",
+      "title": "Versioning Data Is About More than Revisions: A Conceptual Framework and Proposed Principles",
+      "year": 2021,
+      "cited_by_count": 25,
+      "total_references": 18,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 2
+      },
+      "contamination_score": 25.8
+    },
+    {
+      "openalex_id": "W4224230546",
+      "doi": "https://doi.org/10.1016/j.injury.2022.04.012",
+      "title": "Has anything changed in Evidence-Based Medicine?",
+      "year": 2022,
+      "cited_by_count": 25,
+      "total_references": 53,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 2
+      },
+      "contamination_score": 8.8
+    },
+    {
+      "openalex_id": "W3092531092",
+      "doi": "https://doi.org/10.1007/s00228-020-03020-w",
+      "title": "Population pharmacokinetics of lopinavir/ritonavir in Covid-19 patients",
+      "year": 2020,
+      "cited_by_count": 24,
+      "total_references": 29,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 1,
+        "post_retraction": 1
+      },
+      "contamination_score": 16.6
+    },
+    {
+      "openalex_id": "W3156035132",
+      "doi": "https://doi.org/10.3389/fmed.2021.642313",
+      "title": "Management of SARS-CoV-2 Infection: Key Focus in Macrolides Efficacy for COVID-19",
+      "year": 2021,
+      "cited_by_count": 24,
+      "total_references": 76,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 15,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 13,
+        "post_retraction": 1,
+        "unclear_timing": 3
+      },
+      "contamination_score": 14.7
+    },
+    {
+      "openalex_id": "W3157250409",
+      "doi": "https://doi.org/10.1111/cts.13050",
+      "title": "Reimagining the peer\u2010review system for translational health science journals",
+      "year": 2021,
+      "cited_by_count": 24,
+      "total_references": 65,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 43,
+      "post_retraction_count": 43,
+      "status_breakdown": {
+        "post_retraction": 44,
+        "predates_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 88.8
+    },
+    {
+      "openalex_id": "W3160405125",
+      "doi": "https://doi.org/10.1080/03007995.2021.1900365",
+      "title": "AMWA-EMWA-ISMPP joint position statement on medical publications, preprints, and peer review",
+      "year": 2021,
+      "cited_by_count": 24,
+      "total_references": 23,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 31.3
+    },
+    {
+      "openalex_id": "W4388623136",
+      "doi": "https://doi.org/10.1016/j.jacc.2023.08.056",
+      "title": "Challenges and Controversies in Peer Review",
+      "year": 2023,
+      "cited_by_count": 24,
+      "total_references": 47,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 15.3
+    },
+    {
+      "openalex_id": "W3092784093",
+      "doi": "https://doi.org/10.1016/j.jclinepi.2020.10.008",
+      "title": "Access to data from clinical trials in the COVID-19 crisis: open, flexible, and time-sensitive",
+      "year": 2020,
+      "cited_by_count": 23,
+      "total_references": 35,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 6
+      },
+      "contamination_score": 27.4
+    },
+    {
+      "openalex_id": "W3107852051",
+      "doi": "https://doi.org/10.1111/ijcp.13856",
+      "title": "Assessment of COVID\u201019 Treatment containing both Hydroxychloroquine and Azithromycin: A natural clinical trial",
+      "year": 2020,
+      "cited_by_count": 23,
+      "total_references": 24,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 9,
+        "post_retraction": 2,
+        "unclear_timing": 1
+      },
+      "contamination_score": 38.0
+    },
+    {
+      "openalex_id": "W3162256210",
+      "doi": "https://doi.org/10.1002/art.41803",
+      "title": "Cardiovascular Safety of Hydroxychloroquine in US Veterans With Rheumatoid Arthritis",
+      "year": 2021,
+      "cited_by_count": 23,
+      "total_references": 52,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 8,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 8
+      },
+      "contamination_score": 13.1
+    },
+    {
+      "openalex_id": "W4280594563",
+      "doi": "https://doi.org/10.1136/bmj-2021-069400",
+      "title": "Agreement of treatment effects from observational studies and randomized controlled trials evaluating hydroxychloroquine, lopinavir-ritonavir, or dexamethasone for covid-19: meta-epidemiological study",
+      "year": 2022,
+      "cited_by_count": 23,
+      "total_references": 32,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "post_retraction": 5,
+        "predates_retraction": 6,
+        "unclear_timing": 1
+      },
+      "contamination_score": 42.9
+    },
+    {
+      "openalex_id": "W3087429288",
+      "doi": "https://doi.org/10.1016/j.fct.2020.111767",
+      "title": "Comprehensive assessment of side effects in COVID-19 drug pipeline from a network perspective",
+      "year": 2020,
+      "cited_by_count": 22,
+      "total_references": 57,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 5
+      },
+      "contamination_score": 9.8
+    },
+    {
+      "openalex_id": "W3114350151",
+      "doi": "https://doi.org/10.1159/000510557",
+      "title": "SARS-CoV-2 Infection in a Spanish Cohort of CKD-5D Patients: Prevalence, Clinical Presentation, Outcomes, and De-Isolation Results",
+      "year": 2020,
+      "cited_by_count": 22,
+      "total_references": 31,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 5
+      },
+      "contamination_score": 19.4
+    },
+    {
+      "openalex_id": "W3176521067",
+      "doi": "https://doi.org/10.1016/j.jclinepi.2021.06.020",
+      "title": "More consideration is needed for retracted non-Cochrane systematic reviews in medicine: a systematic review",
+      "year": 2021,
+      "cited_by_count": 22,
+      "total_references": 60,
+      "level1_retractions": 4,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 65,
+      "post_retraction_count": 42,
+      "status_breakdown": {
+        "post_retraction": 47,
+        "predates_retraction": 27
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W4200082495",
+      "doi": "https://doi.org/10.1186/s42506-021-00095-w",
+      "title": "The protective role of vitamin C in the management of COVID-19: A Review",
+      "year": 2021,
+      "cited_by_count": 22,
+      "total_references": 72,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 9,
+        "unclear_timing": 3
+      },
+      "contamination_score": 20.0
+    },
+    {
+      "openalex_id": "W4220852013",
+      "doi": "https://doi.org/10.1038/s41467-022-28350-4",
+      "title": "Versioning biological cells for trustworthy cell engineering",
+      "year": 2022,
+      "cited_by_count": 22,
+      "total_references": 74,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 6.5
+    },
+    {
+      "openalex_id": "W4223601725",
+      "doi": "https://doi.org/10.1016/j.drudis.2022.04.001",
+      "title": "Repurposing drugs as COVID-19 therapies: A toxicity evaluation",
+      "year": 2022,
+      "cited_by_count": 22,
+      "total_references": 68,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "predates_retraction": 7,
+        "post_retraction": 5
+      },
+      "contamination_score": 17.3
+    },
+    {
+      "openalex_id": "W3090347447",
+      "doi": "https://doi.org/10.1007/s00296-020-04710-5",
+      "title": "#Covid4Rheum: an analytical twitter study in the time of the COVID-19 pandemic",
+      "year": 2020,
+      "cited_by_count": 21,
+      "total_references": 28,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 2,
+        "unclear_timing": 1
+      },
+      "contamination_score": 30.4
+    },
+    {
+      "openalex_id": "W3093283173",
+      "doi": "https://doi.org/10.1016/j.ejphar.2020.173621",
+      "title": "Perspectives on mechanistic implications of ROS inducers for targeting viral infections",
+      "year": 2020,
+      "cited_by_count": 21,
+      "total_references": 79,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 12,
+      "post_retraction_count": 6,
+      "status_breakdown": {
+        "post_retraction": 6,
+        "predates_retraction": 9
+      },
+      "contamination_score": 19.4
+    },
+    {
+      "openalex_id": "W3112000062",
+      "doi": "https://doi.org/10.1007/978-981-15-9547-9_1",
+      "title": "Healthcare Data Management by Using Blockchain Technology",
+      "year": 2020,
+      "cited_by_count": 21,
+      "total_references": 46,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 9.0
+    },
+    {
+      "openalex_id": "W3131464766",
+      "doi": "https://doi.org/10.1111/jebm.12426",
+      "title": "The mass production of systematic reviews about COVID\u201019: An analysis of PROSPERO records",
+      "year": 2021,
+      "cited_by_count": 21,
+      "total_references": 25,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 6,
+        "unclear_timing": 1
+      },
+      "contamination_score": 29.8
+    },
+    {
+      "openalex_id": "W3138756672",
+      "doi": "https://doi.org/10.1007/s11192-021-03933-y",
+      "title": "Analyzing knowledge entities about COVID-19 using entitymetrics",
+      "year": 2021,
+      "cited_by_count": 21,
+      "total_references": 51,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "unclear_timing": 1,
+        "predates_retraction": 3
+      },
+      "contamination_score": 11.8
+    },
+    {
+      "openalex_id": "W3215294412",
+      "doi": "https://doi.org/10.1136/bmjos-2021-100188",
+      "title": "Misinformation: an empirical study with scientists and communicators during the COVID-19 pandemic",
+      "year": 2021,
+      "cited_by_count": 21,
+      "total_references": 67,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 3,
+        "unclear_timing": 3
+      },
+      "contamination_score": 19.6
+    },
+    {
+      "openalex_id": "W4225728313",
+      "doi": null,
+      "title": "Identification and Development of Therapeutics for COVID-19",
+      "year": 2021,
+      "cited_by_count": 21,
+      "total_references": 339,
+      "level1_retractions": 8,
+      "level1_concerns": 2,
+      "level2_intermediaries": 43,
+      "level2_retraction_hits": 46,
+      "post_retraction_count": 13,
+      "status_breakdown": {
+        "predates_retraction": 53,
+        "post_retraction": 15,
+        "unclear_timing": 3
+      },
+      "contamination_score": 14.4
+    },
+    {
+      "openalex_id": "W3089218429",
+      "doi": "https://doi.org/10.3389/fphar.2020.588132",
+      "title": "The Regulatory Challenges for Drug Repurposing During the Covid-19 Pandemic: The Italian Experience",
+      "year": 2020,
+      "cited_by_count": 20,
+      "total_references": 16,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 3
+      },
+      "contamination_score": 52.5
+    },
+    {
+      "openalex_id": "W3092640250",
+      "doi": "https://doi.org/10.1177/0009922820966306",
+      "title": "Characteristics and Management of Children With COVID-19 in a Tertiary Care Hospital in Turkey",
+      "year": 2020,
+      "cited_by_count": 20,
+      "total_references": 25,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 1,
+        "predates_retraction": 1
+      },
+      "contamination_score": 17.0
+    },
+    {
+      "openalex_id": "W3205411150",
+      "doi": "https://doi.org/10.1093/cid/ciab882",
+      "title": "Lessons Learned from Coronavirus Disease 2019 (COVID-19) Therapies: Critical Perspectives From the Infectious Diseases Society of America (IDSA) COVID-19 Treatment Guideline Panel",
+      "year": 2021,
+      "cited_by_count": 20,
+      "total_references": 18,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 3,
+        "post_retraction": 1
+      },
+      "contamination_score": 31.1
+    },
+    {
+      "openalex_id": "W4221103931",
+      "doi": "https://doi.org/10.5204/mcj.2872",
+      "title": "From COVID-19 Treatment to Miracle Cure",
+      "year": 2022,
+      "cited_by_count": 20,
+      "total_references": 14,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 4,
+        "post_retraction": 2
+      },
+      "contamination_score": 49.6
+    },
+    {
+      "openalex_id": "W3157459967",
+      "doi": "https://doi.org/10.1155/2021/6650469",
+      "title": "Severity and Mortality Associated with Steroid Use among Patients with COVID-19: A Systematic Review and Meta-Analysis",
+      "year": 2021,
+      "cited_by_count": 19,
+      "total_references": 50,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 9.0
+    },
+    {
+      "openalex_id": "W3213574834",
+      "doi": "https://doi.org/10.1016/j.ejphar.2021.174632",
+      "title": "Assessment of proarrhythmogenic risk for chloroquine and hydroxychloroquine using the CiPA concept",
+      "year": 2021,
+      "cited_by_count": 19,
+      "total_references": 115,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 24,
+      "level2_retraction_hits": 28,
+      "post_retraction_count": 6,
+      "status_breakdown": {
+        "post_retraction": 6,
+        "unclear_timing": 3,
+        "predates_retraction": 21
+      },
+      "contamination_score": 16.7
+    },
+    {
+      "openalex_id": "W4381276643",
+      "doi": "https://doi.org/10.1007/978-3-031-27789-4_1",
+      "title": "Infodemic Management in the Twenty-First Century",
+      "year": 2023,
+      "cited_by_count": 19,
+      "total_references": 14,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 1
+      },
+      "contamination_score": 28.6
+    },
+    {
+      "openalex_id": "W3082169420",
+      "doi": "https://doi.org/10.1111/bcp.14540",
+      "title": "Beyond dexamethasone, emerging immuno\u2010thrombotic therapies for COVID\u201019",
+      "year": 2020,
+      "cited_by_count": 18,
+      "total_references": 152,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 21,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 6,
+        "predates_retraction": 15,
+        "unclear_timing": 3
+      },
+      "contamination_score": 7.3
+    },
+    {
+      "openalex_id": "W3085509249",
+      "doi": "https://doi.org/10.1371/journal.pone.0238831",
+      "title": "Competing with a pandemic: Trends in research design in a time of Covid-19",
+      "year": 2020,
+      "cited_by_count": 18,
+      "total_references": 20,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 6
+      },
+      "contamination_score": 48.0
+    },
+    {
+      "openalex_id": "W3093407961",
+      "doi": "https://doi.org/10.1371/journal.pone.0239389",
+      "title": "The first wave of COVID-19 in Malta; a national cross-sectional study",
+      "year": 2020,
+      "cited_by_count": 18,
+      "total_references": 18,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 3,
+        "post_retraction": 1
+      },
+      "contamination_score": 31.1
+    },
+    {
+      "openalex_id": "W3135812366",
+      "doi": "https://doi.org/10.1128/msystems.00233-21",
+      "title": "Identification and Development of Therapeutics for COVID-19",
+      "year": 2021,
+      "cited_by_count": 18,
+      "total_references": 323,
+      "level1_retractions": 7,
+      "level1_concerns": 2,
+      "level2_intermediaries": 41,
+      "level2_retraction_hits": 45,
+      "post_retraction_count": 12,
+      "status_breakdown": {
+        "predates_retraction": 50,
+        "post_retraction": 14,
+        "unclear_timing": 3
+      },
+      "contamination_score": 13.7
+    },
+    {
+      "openalex_id": "W3184958726",
+      "doi": "https://doi.org/10.2147/dddt.s320320",
+      "title": "COVID-19: Vaccine Delivery System, Drug Repurposing and Application of Molecular Modeling Approach",
+      "year": 2021,
+      "cited_by_count": 18,
+      "total_references": 121,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 2,
+        "predates_retraction": 10
+      },
+      "contamination_score": 6.2
+    },
+    {
+      "openalex_id": "W4387461516",
+      "doi": "https://doi.org/10.1080/15265161.2023.2252311",
+      "title": "Generative-AI-Generated Challenges for Health Data Research",
+      "year": 2023,
+      "cited_by_count": 18,
+      "total_references": 17,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1
+      },
+      "contamination_score": 21.2
+    },
+    {
+      "openalex_id": "W3083204490",
+      "doi": "https://doi.org/10.1007/s00210-020-01964-5",
+      "title": "Hydroxychloroquine use and progression or prognosis of COVID-19: a systematic review and meta-analysis",
+      "year": 2020,
+      "cited_by_count": 17,
+      "total_references": 34,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 16,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 16,
+        "post_retraction": 2,
+        "unclear_timing": 2
+      },
+      "contamination_score": 44.6
+    },
+    {
+      "openalex_id": "W3084988703",
+      "doi": "https://doi.org/10.14309/ajg.0000000000000933",
+      "title": "Are Proton Pump Inhibitors Contributing to SARS-COV-2 Infection?",
+      "year": 2020,
+      "cited_by_count": 17,
+      "total_references": 6,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1
+      },
+      "contamination_score": 36.0
+    },
+    {
+      "openalex_id": "W3090327765",
+      "doi": "https://doi.org/10.1161/circep.120.008937",
+      "title": "Safely Administering Potential QTc Prolonging Therapy Across a Large Health Care System in the COVID-19 Era",
+      "year": 2020,
+      "cited_by_count": 17,
+      "total_references": 13,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 5,
+        "unclear_timing": 1
+      },
+      "contamination_score": 47.1
+    },
+    {
+      "openalex_id": "W3123922613",
+      "doi": "https://doi.org/10.1055/a-1247-5271",
+      "title": "COVID-19 Treatment: Drug Safety Prior to Conception and During Pregnancy and Breastfeeding",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 123,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 25,
+      "level2_retraction_hits": 24,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 25,
+        "unclear_timing": 3
+      },
+      "contamination_score": 15.8
+    },
+    {
+      "openalex_id": "W3160522962",
+      "doi": "https://doi.org/10.1007/978-3-030-63761-3_1",
+      "title": "Introduction on Coronavirus Disease (COVID-19) Pandemic: The Global Challenge",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 159,
+      "level1_retractions": 2,
+      "level1_concerns": 1,
+      "level2_intermediaries": 16,
+      "level2_retraction_hits": 11,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "unclear_timing": 5,
+        "post_retraction": 4,
+        "predates_retraction": 13
+      },
+      "contamination_score": 9.0
+    },
+    {
+      "openalex_id": "W3160581926",
+      "doi": "https://doi.org/10.5662/wjm.v11.i3.95",
+      "title": "Tocilizumab as treatment for COVID-19: A systematic review and meta-analysis",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 45,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 7
+      },
+      "contamination_score": 14.6
+    },
+    {
+      "openalex_id": "W3206243467",
+      "doi": "https://doi.org/10.1159/000520258",
+      "title": "The COVID-19 Pandemic: A Health Crisis Managed or a Panic Response with Disastrous Future Consequences?",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 31,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 4
+      },
+      "contamination_score": 19.8
+    },
+    {
+      "openalex_id": "W3215527859",
+      "doi": "https://doi.org/10.1080/20961790.2021.1989548",
+      "title": "Predatory Journals and Meetings in Forensic Sciences: What Every Expert Needs to Know about This \u201cParasitic\u201d Publishing Model",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 59,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 9,
+      "status_breakdown": {
+        "post_retraction": 9,
+        "unclear_timing": 1,
+        "predates_retraction": 2
+      },
+      "contamination_score": 28.2
+    },
+    {
+      "openalex_id": "W4307255072",
+      "doi": "https://doi.org/10.1007/s12015-022-10465-2",
+      "title": "Scientific Integrity Requires Publishing Rebuttals and Retracting Problematic Papers",
+      "year": 2022,
+      "cited_by_count": 17,
+      "total_references": 27,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "post_retraction": 6,
+        "predates_retraction": 4
+      },
+      "contamination_score": 46.5
+    },
+    {
+      "openalex_id": "W4310781335",
+      "doi": "https://doi.org/10.1007/s11135-022-01587-3",
+      "title": "Biased, wrong and counterfeited evidences published during the COVID-19 pandemic, a systematic review of retracted COVID-19 papers",
+      "year": 2022,
+      "cited_by_count": 17,
+      "total_references": 112,
+      "level1_retractions": 62,
+      "level1_concerns": 0,
+      "level2_intermediaries": 9,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 69,
+      "status_breakdown": {
+        "post_retraction": 69,
+        "predates_retraction": 3
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W4313041911",
+      "doi": "https://doi.org/10.1590/18070337-120336",
+      "title": "Pela Ci\u00eancia, contra os cientistas? Negacionismo e as disputas em torno das pol\u00edticas de sa\u00fade durante a pandemia",
+      "year": 2022,
+      "cited_by_count": 17,
+      "total_references": 67,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 6
+      },
+      "contamination_score": 10.7
+    },
+    {
+      "openalex_id": "W3137961959",
+      "doi": "https://doi.org/10.3389/fmolb.2021.637550",
+      "title": "An Overview of Spike Surface Glycoprotein in Severe Acute Respiratory Syndrome\u2013Coronavirus",
+      "year": 2021,
+      "cited_by_count": 16,
+      "total_references": 119,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 5,
+        "predates_retraction": 9,
+        "unclear_timing": 2
+      },
+      "contamination_score": 7.8
+    },
+    {
+      "openalex_id": "W3142253091",
+      "doi": "https://doi.org/10.1590/1980-57642021dn15-010001",
+      "title": "Clinical characteristics of older patients with COVID-19: a systematic review of case reports",
+      "year": 2021,
+      "cited_by_count": 16,
+      "total_references": 70,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 14,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 12,
+        "post_retraction": 2,
+        "unclear_timing": 2
+      },
+      "contamination_score": 13.0
+    },
+    {
+      "openalex_id": "W3084819803",
+      "doi": "https://doi.org/10.1016/j.ajem.2020.09.020",
+      "title": "COVID-19 pandemic is not the time of trial and error",
+      "year": 2020,
+      "cited_by_count": 15,
+      "total_references": 22,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 4
+      },
+      "contamination_score": 21.3
+    },
+    {
+      "openalex_id": "W3152664903",
+      "doi": "https://doi.org/10.1016/j.jdiacomp.2021.107927",
+      "title": "Pharmacological management of COVID-19 in type 2 diabetes",
+      "year": 2021,
+      "cited_by_count": 15,
+      "total_references": 101,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 17,
+      "level2_retraction_hits": 19,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 12,
+        "unclear_timing": 8
+      },
+      "contamination_score": 13.0
+    },
+    {
+      "openalex_id": "W3165521536",
+      "doi": "https://doi.org/10.1080/09286586.2021.1926516",
+      "title": "Factors Affecting the Time to Publication in Ophthalmology Journals: A Comprehensive Bibliometric Analysis",
+      "year": 2021,
+      "cited_by_count": 15,
+      "total_references": 28,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 25.7
+    },
+    {
+      "openalex_id": "W3088535434",
+      "doi": "https://doi.org/10.1007/s11739-020-02510-0",
+      "title": "Current treatment of COVID-19 in renal patients: hope or hype?",
+      "year": 2020,
+      "cited_by_count": 14,
+      "total_references": 69,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 7,
+        "post_retraction": 2,
+        "unclear_timing": 1
+      },
+      "contamination_score": 12.2
+    },
+    {
+      "openalex_id": "W3092177488",
+      "doi": null,
+      "title": "PERCEPTIONS OF COVID-19 VACCINATION AMONG HEALTHCARE PROFESSIONALS IN ROMANIA",
+      "year": 2020,
+      "cited_by_count": 14,
+      "total_references": 25,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 7,
+        "post_retraction": 1
+      },
+      "contamination_score": 27.8
+    },
+    {
+      "openalex_id": "W4381715588",
+      "doi": "https://doi.org/10.1007/s00198-023-06827-2",
+      "title": "Real-world evidence: new opportunities for osteoporosis research. Recommendations from a Working Group from the European Society for Clinical and Economic Aspects of Osteoporosis, Osteoarthritis and Musculoskeletal Diseases (ESCEO)",
+      "year": 2023,
+      "cited_by_count": 14,
+      "total_references": 70,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 7.4
+    },
+    {
+      "openalex_id": "W3163988514",
+      "doi": "https://doi.org/10.1186/s42269-021-00550-w",
+      "title": "Review of a controversial treatment method in the fight against COVID-19 with the example of Algeria",
+      "year": 2021,
+      "cited_by_count": 13,
+      "total_references": 44,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 11,
+      "level2_retraction_hits": 14,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 16,
+        "post_retraction": 1
+      },
+      "contamination_score": 24.0
+    },
+    {
+      "openalex_id": "W4226034508",
+      "doi": "https://doi.org/10.1371/journal.pone.0264828",
+      "title": "Reproducible disease phenotyping at scale: Example of coronary artery disease in UK Biobank",
+      "year": 2022,
+      "cited_by_count": 13,
+      "total_references": 35,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 1
+      },
+      "contamination_score": 14.9
+    },
+    {
+      "openalex_id": "W4376225657",
+      "doi": "https://doi.org/10.1016/j.jcrc.2023.154318",
+      "title": "Major adverse cardiovascular events (MACE) in patients with severe COVID-19 registered in the ISARIC WHO clinical characterization protocol: A prospective, multinational, observational study",
+      "year": 2023,
+      "cited_by_count": 13,
+      "total_references": 58,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 8,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "unclear_timing": 1,
+        "predates_retraction": 5
+      },
+      "contamination_score": 15.4
+    },
+    {
+      "openalex_id": "W4407317780",
+      "doi": "https://doi.org/10.1136/bmjgh-2024-017981",
+      "title": "Observational research in epidemic settings: a roadmap to reform",
+      "year": 2025,
+      "cited_by_count": 13,
+      "total_references": 33,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 1
+      },
+      "contamination_score": 12.1
+    },
+    {
+      "openalex_id": "W4327794554",
+      "doi": "https://doi.org/10.1177/20420986231159752",
+      "title": "Impact of risk communication on patient\u2019s safety during the pandemic",
+      "year": 2023,
+      "cited_by_count": 12,
+      "total_references": 31,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 5,
+        "predates_retraction": 4
+      },
+      "contamination_score": 24.3
+    },
+    {
+      "openalex_id": "W4399721522",
+      "doi": "https://doi.org/10.1016/j.heliyon.2024.e33179",
+      "title": "Progress in SARS-CoV-2, diagnostic and clinical treatment of COVID-19",
+      "year": 2024,
+      "cited_by_count": 12,
+      "total_references": 159,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 21,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 14,
+        "unclear_timing": 4
+      },
+      "contamination_score": 6.3
+    },
+    {
+      "openalex_id": "W4402903013",
+      "doi": "https://doi.org/10.1001/jamanetworkopen.2024.36230",
+      "title": "Treatment Effects in Randomized and Nonrandomized Studies of Pharmacological Interventions",
+      "year": 2024,
+      "cited_by_count": 12,
+      "total_references": 500,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 25,
+      "level2_retraction_hits": 26,
+      "post_retraction_count": 14,
+      "status_breakdown": {
+        "post_retraction": 14,
+        "predates_retraction": 15
+      },
+      "contamination_score": 4.9
+    },
+    {
+      "openalex_id": "W3096971030",
+      "doi": "https://doi.org/10.1016/j.ijid.2020.10.062",
+      "title": "Comparison of antiviral effect for mild-to-moderate COVID-19 cases between lopinavir/ritonavir versus hydroxychloroquine: A nationwide propensity score-matched cohort study",
+      "year": 2020,
+      "cited_by_count": 11,
+      "total_references": 48,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 11,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 13,
+        "post_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 20.0
+    },
+    {
+      "openalex_id": "W4205278044",
+      "doi": "https://doi.org/10.47820/recima21.v3i1.1044",
+      "title": "AUTOMEDICA\u00c7\u00c3O, COVID-19 E PANDEMIAS HIST\u00d3RICAS",
+      "year": 2022,
+      "cited_by_count": 11,
+      "total_references": 10,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 1
+      },
+      "contamination_score": 40.0
+    },
+    {
+      "openalex_id": "W4289170435",
+      "doi": "https://doi.org/10.3389/fpsyt.2022.937330",
+      "title": "Characteristics of global retractions of schizophrenia-related publications: A bibliometric analysis",
+      "year": 2022,
+      "cited_by_count": 11,
+      "total_references": 58,
+      "level1_retractions": 8,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 43,
+      "post_retraction_count": 43,
+      "status_breakdown": {
+        "post_retraction": 49,
+        "predates_retraction": 4,
+        "unclear_timing": 4
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W4384926368",
+      "doi": "https://doi.org/10.2337/dc22-2037",
+      "title": "A Road Map for Peer Review of Real-World Evidence Studies on Safety and Effectiveness of Treatments",
+      "year": 2023,
+      "cited_by_count": 10,
+      "total_references": 56,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 4,
+        "unclear_timing": 1
+      },
+      "contamination_score": 20.9
+    },
+    {
+      "openalex_id": "W4390055893",
+      "doi": "https://doi.org/10.1111/jnu.12952",
+      "title": "An examination of retracted articles in nursing literature",
+      "year": 2023,
+      "cited_by_count": 10,
+      "total_references": 22,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 22,
+      "post_retraction_count": 23,
+      "status_breakdown": {
+        "post_retraction": 27
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W4365447235",
+      "doi": "https://doi.org/10.1145/3592597",
+      "title": "A Survey of Threats to Research Literature-dependent Medical AI Solutions",
+      "year": 2023,
+      "cited_by_count": 9,
+      "total_references": 93,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 11,
+      "level2_retraction_hits": 14,
+      "post_retraction_count": 9,
+      "status_breakdown": {
+        "post_retraction": 9,
+        "predates_retraction": 6
+      },
+      "contamination_score": 16.8
+    },
+    {
+      "openalex_id": "W4403065771",
+      "doi": "https://doi.org/10.1057/s41599-024-03804-w",
+      "title": "The impact of COVID-19 on the debate on open science: a qualitative analysis of published materials from the period of the pandemic",
+      "year": 2024,
+      "cited_by_count": 9,
+      "total_references": 90,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 31,
+      "post_retraction_count": 31,
+      "status_breakdown": {
+        "post_retraction": 33,
+        "predates_retraction": 2,
+        "unclear_timing": 1
+      },
+      "contamination_score": 51.7
+    },
+    {
+      "openalex_id": "W4205411495",
+      "doi": "https://doi.org/10.51324/86010749.11",
+      "title": "Estudo de Caso: Uma Abordagem a partir do Papel do Te\u00f3logo para a Comunidade Crist\u00e3 Evang\u00e9lica Durante a Pandemia da Covid-19 nos Anos 2020 / 2021",
+      "year": 2021,
+      "cited_by_count": 8,
+      "total_references": 59,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "unclear_timing": 1,
+        "predates_retraction": 2
+      },
+      "contamination_score": 10.6
+    },
+    {
+      "openalex_id": "W3123798693",
+      "doi": "https://doi.org/10.21518/2079-701x-2020-21-26-40",
+      "title": "Drug-induced arrhythmias",
+      "year": 2021,
+      "cited_by_count": 7,
+      "total_references": 45,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 2,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 2
+      },
+      "contamination_score": 9.8
+    },
+    {
+      "openalex_id": "W4402220949",
+      "doi": "https://doi.org/10.1038/s44276-024-00090-6",
+      "title": "Towards replicability and sustainability in cancer research",
+      "year": 2024,
+      "cited_by_count": 7,
+      "total_references": 43,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "post_retraction": 5,
+        "predates_retraction": 5
+      },
+      "contamination_score": 23.0
+    },
+    {
+      "openalex_id": "W4403924668",
+      "doi": "https://doi.org/10.1177/09636625241290142",
+      "title": "\u201cThey Only Silence the Truth\u201d: COVID-19 retractions and the politicization of science",
+      "year": 2024,
+      "cited_by_count": 4,
+      "total_references": 51,
+      "level1_retractions": 5,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 11,
+      "status_breakdown": {
+        "post_retraction": 11
+      },
+      "contamination_score": 49.4
+    },
+    {
+      "openalex_id": "W4412042307",
+      "doi": "https://doi.org/10.1038/s41598-025-09275-6",
+      "title": "The PRINCIPLE randomised controlled open label platform trial of hydroxychloroquine for treating COVID19 in community based patients at high risk",
+      "year": 2025,
+      "cited_by_count": 3,
+      "total_references": 17,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 8,
+      "level2_retraction_hits": 12,
+      "post_retraction_count": 5,
+      "status_breakdown": {
+        "post_retraction": 5,
+        "predates_retraction": 9
+      },
+      "contamination_score": 69.1
+    },
+    {
+      "openalex_id": "W3085845277",
+      "doi": "https://doi.org/10.3390/biomimetics5030045",
+      "title": "Facile Synthesis of Antimicrobial Aloe Vera-\u201cSmart\u201d Triiodide-PVP Biomaterials",
+      "year": 2020,
+      "cited_by_count": 23,
+      "total_references": 100,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 4,
+        "post_retraction": 2,
+        "unclear_timing": 1
+      },
+      "contamination_score": 7.5
+    },
+    {
+      "openalex_id": "W3137683702",
+      "doi": "https://doi.org/10.1093/labmed/lmaa113",
+      "title": "The Network That Never Sleeps",
+      "year": 2020,
+      "cited_by_count": 21,
+      "total_references": 43,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 2
+      },
+      "contamination_score": 11.8
+    },
+    {
+      "openalex_id": "W3116858042",
+      "doi": "https://doi.org/10.1016/j.reuma.2020.08.004",
+      "title": "SARS-CoV-2 (COVID-19) en pacientes con alg\u00fan grado de inmunosupresi\u00f3n",
+      "year": 2020,
+      "cited_by_count": 20,
+      "total_references": 96,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 11,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 9,
+        "unclear_timing": 3
+      },
+      "contamination_score": 8.0
+    },
+    {
+      "openalex_id": "W3162307565",
+      "doi": "https://doi.org/10.1136/medethics-2021-107252",
+      "title": "Fraud and retraction in perioperative medicine publications: what we learned and what can be implemented to prevent future recurrence",
+      "year": 2021,
+      "cited_by_count": 20,
+      "total_references": 63,
+      "level1_retractions": 7,
+      "level1_concerns": 1,
+      "level2_intermediaries": 17,
+      "level2_retraction_hits": 76,
+      "post_retraction_count": 14,
+      "status_breakdown": {
+        "post_retraction": 15,
+        "predates_retraction": 69
+      },
+      "contamination_score": 96.6
+    },
+    {
+      "openalex_id": "W3086538882",
+      "doi": "https://doi.org/10.1111/cts.12883",
+      "title": "Insights on the Evidence of Cardiotoxicity of Hydroxychloroquine Prior and During COVID\u201019 Epidemic",
+      "year": 2020,
+      "cited_by_count": 19,
+      "total_references": 48,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 5
+      },
+      "contamination_score": 11.7
+    },
+    {
+      "openalex_id": "W3116681383",
+      "doi": "https://doi.org/10.2147/clep.s288677",
+      "title": "Retraction of COVID-19 Pharmacoepidemiology Research Could Have Been Avoided by Effective Use of Reporting Guidelines",
+      "year": 2020,
+      "cited_by_count": 19,
+      "total_references": 21,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 23,
+      "post_retraction_count": 16,
+      "status_breakdown": {
+        "post_retraction": 17,
+        "unclear_timing": 8,
+        "predates_retraction": 1
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3163041385",
+      "doi": "https://doi.org/10.1007/s13278-021-00750-2",
+      "title": "The nature, cause and consequence of COVID-19 panic among social media users in India",
+      "year": 2021,
+      "cited_by_count": 19,
+      "total_references": 47,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 5
+      },
+      "contamination_score": 12.8
+    },
+    {
+      "openalex_id": "W4289878242",
+      "doi": "https://doi.org/10.1016/j.cmi.2022.07.006",
+      "title": "Daily tenofovir disoproxil fumarate/emtricitabine and hydroxychloroquine for pre-exposure prophylaxis of COVID-19: a double-blind placebo-controlled randomized trial in healthcare workers",
+      "year": 2022,
+      "cited_by_count": 19,
+      "total_references": 40,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 3
+      },
+      "contamination_score": 15.0
+    },
+    {
+      "openalex_id": "W3086373419",
+      "doi": "https://doi.org/10.1038/s43247-020-00018-1",
+      "title": "Pandemic politics\u2014lessons for solar geoengineering",
+      "year": 2020,
+      "cited_by_count": 18,
+      "total_references": 14,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1
+      },
+      "contamination_score": 25.7
+    },
+    {
+      "openalex_id": "W3094035529",
+      "doi": "https://doi.org/10.1080/14760584.2020.1843432",
+      "title": "COVID-19 in health-care workers: lessons from SARS and MERS epidemics and perspectives for chemoprophylaxis and vaccines.",
+      "year": 2020,
+      "cited_by_count": 18,
+      "total_references": 105,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 14,
+      "level2_retraction_hits": 11,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 11,
+        "unclear_timing": 4
+      },
+      "contamination_score": 9.8
+    },
+    {
+      "openalex_id": "W3105395511",
+      "doi": "https://doi.org/10.1080/17476348.2021.1854092",
+      "title": "An effective drug against COVID-19: reality or dream?",
+      "year": 2020,
+      "cited_by_count": 18,
+      "total_references": 93,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 17,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 18,
+        "post_retraction": 2,
+        "unclear_timing": 2
+      },
+      "contamination_score": 12.9
+    },
+    {
+      "openalex_id": "W3088623323",
+      "doi": "https://doi.org/10.3389/fmed.2020.579100",
+      "title": "Preprints in Medicine: Useful or Harmful?",
+      "year": 2020,
+      "cited_by_count": 17,
+      "total_references": 30,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 35.1
+    },
+    {
+      "openalex_id": "W3093201524",
+      "doi": "https://doi.org/10.1007/s00701-020-04615-z",
+      "title": "An analysis of retractions in neurosurgery and allied clinical and basic science specialties",
+      "year": 2020,
+      "cited_by_count": 17,
+      "total_references": 26,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 15,
+      "status_breakdown": {
+        "post_retraction": 17,
+        "predates_retraction": 1
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3107392211",
+      "doi": "https://doi.org/10.5694/mja2.50855",
+      "title": "Changes in medical scientific publication associated with the COVID\u201019 pandemic",
+      "year": 2020,
+      "cited_by_count": 17,
+      "total_references": 10,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3123982393",
+      "doi": "https://doi.org/10.2174/0929867327666200903115138",
+      "title": "Targeting COVID-19 in Parkinson\u2019s Patients: Drugs Repurposed",
+      "year": 2020,
+      "cited_by_count": 17,
+      "total_references": 151,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 17,
+      "level2_retraction_hits": 22,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 21,
+        "post_retraction": 2,
+        "unclear_timing": 3
+      },
+      "contamination_score": 9.6
+    },
+    {
+      "openalex_id": "W3127267011",
+      "doi": "https://doi.org/10.1002/sctm.20-0508",
+      "title": "Benefits and obstacles to cell therapy in neonates: The INCuBAToR (Innovative Neonatal Cellular Therapy for Bronchopulmonary Dysplasia: Accelerating Translation of Research)",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 68,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 6,
+      "status_breakdown": {
+        "post_retraction": 6,
+        "predates_retraction": 4
+      },
+      "contamination_score": 20.0
+    },
+    {
+      "openalex_id": "W3172147485",
+      "doi": "https://doi.org/10.1080/20477724.2021.1936818",
+      "title": "Hydroxychloroquine and mortality in COVID-19 patients: a systematic review and a meta-analysis of observational studies and randomized controlled trials",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 63,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 36,
+      "level2_retraction_hits": 41,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 40,
+        "unclear_timing": 5
+      },
+      "contamination_score": 36.8
+    },
+    {
+      "openalex_id": "W3189052510",
+      "doi": "https://doi.org/10.1001/jamainternmed.2021.4112",
+      "title": "Ongoing Citations of a Retracted Study Involving Cardiovascular Disease, Drug Therapy, and Mortality in COVID-19",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 5,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 72.0
+    },
+    {
+      "openalex_id": "W3212791875",
+      "doi": "https://doi.org/10.1590/2318-0889202133e210001",
+      "title": "Reasons and implications of retracted articles in Brazil",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 60,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 13,
+      "level2_retraction_hits": 48,
+      "post_retraction_count": 45,
+      "status_breakdown": {
+        "post_retraction": 49,
+        "predates_retraction": 1,
+        "unclear_timing": 3
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3214771134",
+      "doi": "https://doi.org/10.23736/s0026-4806.21.07489-9",
+      "title": "Scientometric analysis of medical publications during COVID-19 pandemic: the twenty-twenty research boom",
+      "year": 2021,
+      "cited_by_count": 17,
+      "total_references": 40,
+      "level1_retractions": 4,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 8,
+      "status_breakdown": {
+        "post_retraction": 8,
+        "unclear_timing": 3,
+        "predates_retraction": 2
+      },
+      "contamination_score": 51.8
+    },
+    {
+      "openalex_id": "W4309018696",
+      "doi": "https://doi.org/10.1177/20542704221132139",
+      "title": "Open science and conflict of interest policies of medical and health sciences journals before and during the COVID-19 pandemic: A repeat cross-sectional study",
+      "year": 2022,
+      "cited_by_count": 17,
+      "total_references": 31,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 6,
+      "status_breakdown": {
+        "post_retraction": 8,
+        "predates_retraction": 1
+      },
+      "contamination_score": 42.7
+    },
+    {
+      "openalex_id": "W3085585770",
+      "doi": "https://doi.org/10.1016/j.ijid.2020.09.037",
+      "title": "The importance of patients\u2019 case-mix for the correct interpretation of the hospital fatality rate in COVID-19 disease",
+      "year": 2020,
+      "cited_by_count": 16,
+      "total_references": 28,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 2,
+        "post_retraction": 1
+      },
+      "contamination_score": 18.6
+    },
+    {
+      "openalex_id": "W3133377536",
+      "doi": "https://doi.org/10.1002/pbc.28962",
+      "title": "The Global COVID\u201019 Observatory and Resource Center for Childhood Cancer: A response for the pediatric oncology community by SIOP and St. Jude Global",
+      "year": 2021,
+      "cited_by_count": 16,
+      "total_references": 16,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 1,
+      "level2_retraction_hits": 1,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2
+      },
+      "contamination_score": 30.0
+    },
+    {
+      "openalex_id": "W3154759390",
+      "doi": "https://doi.org/10.1007/s11196-021-09840-y",
+      "title": "The Global Regulation of \u201cFake News\u201d in the Time of Oxymora: Facts and Fictions about the Covid-19 Pandemic as Coincidences or Predictive Programming?",
+      "year": 2021,
+      "cited_by_count": 16,
+      "total_references": 133,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 4
+      },
+      "contamination_score": 7.5
+    },
+    {
+      "openalex_id": "W4307862810",
+      "doi": "https://doi.org/10.3390/v14112417",
+      "title": "Use of Human Lung Tissue Models for Screening of Drugs against SARS-CoV-2 Infection",
+      "year": 2022,
+      "cited_by_count": 16,
+      "total_references": 71,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 8,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "unclear_timing": 5,
+        "predates_retraction": 4
+      },
+      "contamination_score": 9.3
+    },
+    {
+      "openalex_id": "W3086308305",
+      "doi": "https://doi.org/10.1111/cts.12866",
+      "title": "Important Pharmacogenetic Information for Drugs Prescribed During the SARS\u2010CoV\u20102 Infection (COVID\u201019)",
+      "year": 2020,
+      "cited_by_count": 15,
+      "total_references": 109,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 11,
+      "level2_retraction_hits": 11,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 10
+      },
+      "contamination_score": 8.1
+    },
+    {
+      "openalex_id": "W3095455371",
+      "doi": "https://doi.org/10.1111/ijcp.13825",
+      "title": "An overview of antiviral strategies for coronavirus 2 (SARS\u2010CoV\u20102) infection with special reference to antimalarial drugs chloroquine and hydroxychloroquine",
+      "year": 2020,
+      "cited_by_count": 15,
+      "total_references": 49,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 10,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 12,
+        "post_retraction": 2
+      },
+      "contamination_score": 19.1
+    },
+    {
+      "openalex_id": "W3168361152",
+      "doi": "https://doi.org/10.1515/opan-2020-0104",
+      "title": "Necrosecurity, Immunosupremacy, and Survivorship in the Political Imagination of COVID-19",
+      "year": 2021,
+      "cited_by_count": 15,
+      "total_references": 46,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 0,
+      "level2_retraction_hits": 0,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1
+      },
+      "contamination_score": 7.8
+    },
+    {
+      "openalex_id": "W3192828464",
+      "doi": "https://doi.org/10.1002/jcla.23923",
+      "title": "Risk factors for prolonged virus shedding of respiratory tract and fecal in adults with severe acute respiratory syndrome coronavirus\u20102 infection",
+      "year": 2021,
+      "cited_by_count": 15,
+      "total_references": 40,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 4
+      },
+      "contamination_score": 15.3
+    },
+    {
+      "openalex_id": "W4206286728",
+      "doi": "https://doi.org/10.1080/08989621.2022.2029704",
+      "title": "Research integrity during the COVID-19 pandemic: Perspectives of health science researchers at an Academic Health Science Center",
+      "year": 2022,
+      "cited_by_count": 15,
+      "total_references": 42,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 41,
+      "post_retraction_count": 33,
+      "status_breakdown": {
+        "post_retraction": 35,
+        "predates_retraction": 6,
+        "unclear_timing": 4
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3081347388",
+      "doi": "https://doi.org/10.1038/s41598-020-78360-9",
+      "title": "Absence of relevant QT interval prolongation in not critically ill COVID-19 patients",
+      "year": 2020,
+      "cited_by_count": 14,
+      "total_references": 29,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 5,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 6,
+        "post_retraction": 1
+      },
+      "contamination_score": 23.4
+    },
+    {
+      "openalex_id": "W3085292756",
+      "doi": "https://doi.org/10.1016/j.amjmed.2020.08.021",
+      "title": "The Decline of the Experimental Paradigm During the COVID-19 Pandemic: A Template for the Future",
+      "year": 2020,
+      "cited_by_count": 14,
+      "total_references": 70,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 6,
+      "level2_retraction_hits": 6,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 6
+      },
+      "contamination_score": 13.7
+    },
+    {
+      "openalex_id": "W3128744730",
+      "doi": "https://doi.org/10.1007/s00296-021-04797-4",
+      "title": "The impact of COVID-19 on rheumatology patients in a large UK centre using an innovative data collection technique: prevalence and effect of social shielding",
+      "year": 2021,
+      "cited_by_count": 14,
+      "total_references": 20,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 3,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "unclear_timing": 1,
+        "predates_retraction": 3
+      },
+      "contamination_score": 24.9
+    },
+    {
+      "openalex_id": "W3139128289",
+      "doi": "https://doi.org/10.1080/14656566.2021.1898589",
+      "title": "Does hydroxychloroquine still have any role in the COVID-19 pandemic?",
+      "year": 2021,
+      "cited_by_count": 14,
+      "total_references": 84,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 16,
+      "level2_retraction_hits": 19,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 2,
+        "predates_retraction": 15,
+        "unclear_timing": 5
+      },
+      "contamination_score": 15.3
+    },
+    {
+      "openalex_id": "W3154361643",
+      "doi": "https://doi.org/10.1016/j.jclinepi.2021.03.032",
+      "title": "COVID-19 and the research scholarship ecosystem: help!",
+      "year": 2021,
+      "cited_by_count": 14,
+      "total_references": 24,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 2,
+      "level2_retraction_hits": 25,
+      "post_retraction_count": 26,
+      "status_breakdown": {
+        "predates_retraction": 1,
+        "post_retraction": 26,
+        "unclear_timing": 1
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3163041597",
+      "doi": "https://doi.org/10.1016/j.crbeha.2021.100045",
+      "title": "An extended state of uncertainty: A snap-shot of expressions of concern in neuroscience",
+      "year": 2021,
+      "cited_by_count": 14,
+      "total_references": 70,
+      "level1_retractions": 13,
+      "level1_concerns": 7,
+      "level2_intermediaries": 20,
+      "level2_retraction_hits": 25,
+      "post_retraction_count": 20,
+      "status_breakdown": {
+        "post_retraction": 32,
+        "predates_retraction": 22,
+        "unclear_timing": 2
+      },
+      "contamination_score": 100.0
+    },
+    {
+      "openalex_id": "W3197305097",
+      "doi": "https://doi.org/10.15690/vramn1474",
+      "title": "Mechanisms of Damage to the Cardiovascular System in COVID-19",
+      "year": 2021,
+      "cited_by_count": 14,
+      "total_references": 64,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 8,
+      "level2_retraction_hits": 5,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 6
+      },
+      "contamination_score": 10.3
+    },
+    {
+      "openalex_id": "W3215652673",
+      "doi": "https://doi.org/10.1590/1414-431x2021e11631",
+      "title": "An overview on the current available treatment for COVID-19 and the impact of antibiotic administration during the pandemic",
+      "year": 2021,
+      "cited_by_count": 14,
+      "total_references": 85,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 26,
+      "level2_retraction_hits": 29,
+      "post_retraction_count": 6,
+      "status_breakdown": {
+        "predates_retraction": 26,
+        "post_retraction": 6,
+        "unclear_timing": 1
+      },
+      "contamination_score": 24.5
+    },
+    {
+      "openalex_id": "W3217527517",
+      "doi": "https://doi.org/10.1002/jcph.2006",
+      "title": "Off\u2010Label Use of Hydroxychloroquine in COVID\u201019: Analysis of Reports of Suspected Adverse Reactions From the Italian National Network of Pharmacovigilance",
+      "year": 2021,
+      "cited_by_count": 14,
+      "total_references": 65,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 28,
+      "level2_retraction_hits": 31,
+      "post_retraction_count": 3,
+      "status_breakdown": {
+        "predates_retraction": 28,
+        "post_retraction": 3,
+        "unclear_timing": 4
+      },
+      "contamination_score": 30.1
+    },
+    {
+      "openalex_id": "W4200535610",
+      "doi": "https://doi.org/10.2147/cpaa.s331660",
+      "title": "Potential of Quinine Sulfate for COVID-19 Treatment and Its Safety Profile: Review",
+      "year": 2021,
+      "cited_by_count": 14,
+      "total_references": 55,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 12,
+      "level2_retraction_hits": 13,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 11,
+        "unclear_timing": 1
+      },
+      "contamination_score": 19.2
+    },
+    {
+      "openalex_id": "W4220891573",
+      "doi": "https://doi.org/10.1007/s11051-022-05452-0",
+      "title": "Nanotechnology and COVID-19: quo vadis?",
+      "year": 2022,
+      "cited_by_count": 14,
+      "total_references": 73,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 10,
+      "level2_retraction_hits": 9,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "post_retraction": 3,
+        "predates_retraction": 8,
+        "unclear_timing": 5
+      },
+      "contamination_score": 13.1
+    },
+    {
+      "openalex_id": "W4225120315",
+      "doi": "https://doi.org/10.1080/02691728.2022.2042421",
+      "title": "Why Trust Raoult? How Social Indicators Inform the Reputations of Experts",
+      "year": 2022,
+      "cited_by_count": 14,
+      "total_references": 51,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 7,
+      "level2_retraction_hits": 8,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "predates_retraction": 8,
+        "post_retraction": 1,
+        "unclear_timing": 1
+      },
+      "contamination_score": 15.9
+    },
+    {
+      "openalex_id": "W3137899850",
+      "doi": "https://doi.org/10.2174/1874350102114010227",
+      "title": "Impact of COVID-19 Pandemic on the Psychological Status of Palestinian Adults in the West Bank, Palestine; A Cross-Sectional Study",
+      "year": 2021,
+      "cited_by_count": 13,
+      "total_references": 44,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 3,
+      "level2_retraction_hits": 7,
+      "post_retraction_count": 1,
+      "status_breakdown": {
+        "post_retraction": 1,
+        "predates_retraction": 7,
+        "unclear_timing": 1
+      },
+      "contamination_score": 15.1
+    },
+    {
+      "openalex_id": "W3180564861",
+      "doi": "https://doi.org/10.1002/rmv.2276",
+      "title": "Hydroxychloroquine in the treatment of coronavirus disease 2019: Rapid updated systematic review and meta\u2010analysis",
+      "year": 2021,
+      "cited_by_count": 13,
+      "total_references": 67,
+      "level1_retractions": 3,
+      "level1_concerns": 0,
+      "level2_intermediaries": 30,
+      "level2_retraction_hits": 39,
+      "post_retraction_count": 9,
+      "status_breakdown": {
+        "predates_retraction": 30,
+        "post_retraction": 9,
+        "unclear_timing": 5
+      },
+      "contamination_score": 43.1
+    },
+    {
+      "openalex_id": "W3207831858",
+      "doi": "https://doi.org/10.3390/ijms222011143",
+      "title": "Potential Novel Thioether-Amide or Guanidine-Linker Class of SARS-CoV-2 Virus RNA-Dependent RNA Polymerase Inhibitors Identified by High-Throughput Virtual Screening Coupled to Free-Energy Calculations",
+      "year": 2021,
+      "cited_by_count": 13,
+      "total_references": 85,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 4,
+      "level2_retraction_hits": 4,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 3,
+        "post_retraction": 2,
+        "unclear_timing": 2
+      },
+      "contamination_score": 8.8
+    },
+    {
+      "openalex_id": "W3126078884",
+      "doi": "https://doi.org/10.1007/s40121-021-00397-8",
+      "title": "The Efficacy and Safety of Hydroxychloroquine in Patients with COVID-19: A Multicenter National Retrospective Cohort",
+      "year": 2021,
+      "cited_by_count": 12,
+      "total_references": 49,
+      "level1_retractions": 2,
+      "level1_concerns": 0,
+      "level2_intermediaries": 11,
+      "level2_retraction_hits": 11,
+      "post_retraction_count": 2,
+      "status_breakdown": {
+        "predates_retraction": 11,
+        "post_retraction": 2
+      },
+      "contamination_score": 20.4
+    },
+    {
+      "openalex_id": "W3135247751",
+      "doi": "https://doi.org/10.1155/2021/6659410",
+      "title": "Hydroxychloroquine Effects on TLR Signalling: Underexposed but Unneglectable in COVID-19",
+      "year": 2021,
+      "cited_by_count": 12,
+      "total_references": 65,
+      "level1_retractions": 1,
+      "level1_concerns": 0,
+      "level2_intermediaries": 16,
+      "level2_retraction_hits": 16,
+      "post_retraction_count": 4,
+      "status_breakdown": {
+        "post_retraction": 4,
+        "predates_retraction": 16,
+        "unclear_timing": 2
+      },
+      "contamination_score": 20.4
+    }
+  ]
+}

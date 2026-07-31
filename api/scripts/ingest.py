@@ -18,9 +18,10 @@ ROOT = Path(__file__).resolve().parents[2]   # repo root
 API_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(API_DIR))             # so `ghostcite` imports work
 
-from ghostcite.config import DATABASE_URL, USER_EMAIL  # noqa: E402
+from ghostcite.config import DATABASE_URL, USER_EMAIL, OPENALEX_API_KEY  # noqa: E402
 
-SCHEMA_PATH = ROOT / "sql" / "schema.sql"
+# schema.sql lives under api/, the CSV under the repo-level data/ dir.
+SCHEMA_PATH = API_DIR / "sql" / "schema.sql"
 CSV_PATH = Path(os.getenv("RETRACTION_CSV", ROOT / "data" / "retraction_watch.csv"))
 
 
@@ -144,6 +145,8 @@ async def resolve_openalex_ids(conn):
                 f"?filter=doi:{'|'.join(chunk)}&per-page=50&select=id,doi"
                 f"&mailto={USER_EMAIL}"
             )
+            if OPENALEX_API_KEY:
+                url += f"&api_key={OPENALEX_API_KEY}"
             try:
                 resp = await client.get(url)
                 if resp.status_code == 200:

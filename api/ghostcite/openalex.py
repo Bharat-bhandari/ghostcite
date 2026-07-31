@@ -1,16 +1,24 @@
 import asyncio
 import html
+import logging
 import re
 
 import httpx
 import asyncpg
 from typing import List, Dict, Any
 from ghostcite.db import normalize_id
+from ghostcite.config import OPENALEX_API_KEY, OPENALEX_AUTH_MODE
+
+logger = logging.getLogger(__name__)
 
 BASE_URL = "https://api.openalex.org/works"
 FIELDS = "id,doi,title,publication_year,publication_date,referenced_works,is_retracted,type,cited_by_count"
 
-MAX_RETRIES = 3
+MAX_RETRIES = 5
+
+# Anonymous polite pool is ~10 req/s. An authenticated key raises that
+# substantially, so pace less aggressively when one is configured.
+MIN_REQUEST_INTERVAL = 0.03 if OPENALEX_API_KEY else 0.15
 
 # A DOI is "10.<registrant>/<suffix>"; the suffix runs to the first whitespace.
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"<>]+")
@@ -41,42 +49,98 @@ def is_retraction_notice(work: Dict[str, Any]) -> bool:
 
 class OpenAlexClient:
     def __init__(self, http_client: httpx.AsyncClient, db_pool: asyncpg.Pool, email: str,
-                 max_concurrency: int = 8):
+                 max_concurrency: int | None = None, api_key: str | None = None):
         self.http = http_client
         self.pool = db_pool
         self.email = email
+        self.api_key = OPENALEX_API_KEY if api_key is None else api_key
+        if max_concurrency is None:
+            max_concurrency = 12 if self.api_key else 4
         self.semaphore = asyncio.Semaphore(max_concurrency)
+        self._pace_lock = asyncio.Lock()
+        self._last_request = 0.0
         # Reset per check by reset_stats(); reported in Report.summary.
         self.cache_hits = 0
         self.cache_misses = 0
+
+    def _auth(self, params: Dict[str, Any]) -> tuple[Dict[str, Any], Dict[str, str]]:
+        """Attach credentials the way this account expects."""
+        headers: Dict[str, str] = {}
+        if not self.api_key:
+            return params, headers
+        if OPENALEX_AUTH_MODE == "bearer":
+            headers["Authorization"] = f"Bearer {self.api_key}"
+        else:
+            params = {**params, "api_key": self.api_key}
+        return params, headers
 
     def reset_stats(self) -> None:
         self.cache_hits = 0
         self.cache_misses = 0
 
+    async def _pace(self) -> None:
+        """Space requests out globally, whatever the caller's concurrency."""
+        async with self._pace_lock:
+            now = asyncio.get_event_loop().time()
+            wait = self._last_request + MIN_REQUEST_INTERVAL - now
+            if wait > 0:
+                await asyncio.sleep(wait)
+            self._last_request = asyncio.get_event_loop().time()
+
     async def _get(self, params: Dict[str, Any]) -> Dict[str, Any]:
-        """GET with backoff on 429/5xx.
+        """GET with pacing and backoff on 429/5xx.
 
         Raises once the retries are spent rather than returning empty, so a
-        dropped batch can never be mistaken for "no results".
+        dropped batch can never be mistaken for "no results" -- silently
+        missing data would corrupt a bulk run's denominator.
         """
         async with self.semaphore:
             for attempt in range(MAX_RETRIES):
                 last = attempt == MAX_RETRIES - 1
+                await self._pace()
+                auth_params, auth_headers = self._auth(params)
                 try:
-                    resp = await self.http.get(BASE_URL, params=params)
+                    resp = await self.http.get(
+                        BASE_URL, params=auth_params, headers=auth_headers or None
+                    )
                     if resp.status_code == 429 or resp.status_code >= 500:
                         if last:
                             resp.raise_for_status()
-                        await asyncio.sleep(2 ** attempt)
+                        # Honour Retry-After when the server sends one;
+                        # otherwise exponential backoff from 2s.
+                        retry_after = resp.headers.get("Retry-After")
+                        delay = (
+                            float(retry_after)
+                            if retry_after and retry_after.isdigit()
+                            else 2 ** (attempt + 1)
+                        )
+                        # Silence here reads as a hang. Say what is happening.
+                        print(
+                            f"  [openalex] HTTP {resp.status_code}, "
+                            f"retry {attempt + 1}/{MAX_RETRIES} in {delay:.0f}s",
+                            flush=True,
+                        )
+                        await asyncio.sleep(delay)
                         continue
                     resp.raise_for_status()
                     return resp.json()
+                except httpx.HTTPStatusError:
+                    if last:
+                        raise
+                    await asyncio.sleep(2 ** (attempt + 1))
                 except httpx.HTTPError:
                     if last:
                         raise
                     await asyncio.sleep(2 ** attempt)
         raise httpx.HTTPError("OpenAlex request failed after retries")
+
+    async def get_json(self, params: Dict[str, Any]) -> Dict[str, Any]:
+        """Public paced+retrying GET, for callers building their own queries.
+
+        Scripts must route through this rather than the raw httpx client, or
+        they bypass the rate limiting and trip 429s on the first request.
+        """
+        return await self._get({**params, "mailto": self.email})
 
     async def get_cached_works(self, ids: List[str]) -> Dict[str, Dict[str, Any]]:
         if not ids:
