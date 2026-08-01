@@ -13,6 +13,7 @@ RUN pip install --no-cache-dir \
         "httpx>=0.28.1" \
         "pydantic>=2.13.4" \
         "python-dotenv>=1.2.2" \
+        "slowapi>=0.1.9" \
         "uvicorn>=0.52.0"
 
 COPY ghostcite ./ghostcite

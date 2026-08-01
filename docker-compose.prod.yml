@@ -1,0 +1,79 @@
+# Production stack for a shared VPS that also runs other apps.
+#
+# Every service uses a dedicated container name and every port is published
+# on 127.0.0.1 only, on ports unlikely to collide with anything else already
+# running on the host. Nothing here is reachable from outside the box on its
+# own -- put a reverse proxy (nginx, Caddy, Traefik...) in front of
+# 127.0.0.1:8001 (api) and 127.0.0.1:3002 (web) to terminate TLS and expose
+# them under real domains. See README/deploy notes for an example nginx config.
+#
+# Run with a dedicated prod env file so it never shares NEXT_PUBLIC_API_URL,
+# CORS_ORIGINS or DB credentials with local dev's `.env`:
+#   docker compose --env-file .env.production -f docker-compose.prod.yml up -d --build
+
+name: ghostcite-prod
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: ghostcite_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${PGUSER:-postgres}
+      POSTGRES_PASSWORD: ${PGPASSWORD:?set PGPASSWORD in .env.production}
+      POSTGRES_DB: ${PGDATABASE:-ghostcite}
+    volumes:
+      - ghostcite_pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5433:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-postgres}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: ./api
+    container_name: ghostcite_api
+    restart: unless-stopped
+    environment:
+      # Inside the compose network the host is the service name and the
+      # container-internal port (5432), regardless of the host-side 5433 mapping.
+      DATABASE_URL: postgresql://${PGUSER:-postgres}:${PGPASSWORD}@db:5432/${PGDATABASE:-ghostcite}
+      USER_EMAIL: ${USER_EMAIL}
+      OPENALEX_API_KEY: ${OPENALEX_API_KEY:-}
+      OPENALEX_AUTH_MODE: ${OPENALEX_AUTH_MODE:-param}
+      # Must be the public origin(s) the Next.js frontend is served from,
+      # e.g. https://ghostcite.example.com -- not a container-network address.
+      CORS_ORIGINS: ${CORS_ORIGINS:?set CORS_ORIGINS in .env.production to the frontend's public origin}
+    volumes:
+      - ./data:/data:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8001:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request;urllib.request.urlopen('http://localhost:8000/health')\""]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  web:
+    build:
+      context: ./web
+      args:
+        # Inlined into the client bundle at build time -- the browser calls
+        # this URL directly, so it must be the API's public URL (behind the
+        # reverse proxy), e.g. https://api.ghostcite.example.com.
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:?set NEXT_PUBLIC_API_URL in .env.production to the API's public URL}
+    container_name: ghostcite_web
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "127.0.0.1:3002:3000"
+
+volumes:
+  ghostcite_pgdata:
+    name: ghostcite_pgdata

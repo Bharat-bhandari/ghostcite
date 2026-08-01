@@ -6,9 +6,12 @@ from pathlib import Path
 
 import asyncpg
 import httpx
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+from slowapi import Limiter, _rate_limit_exceeded_handler
+from slowapi.errors import RateLimitExceeded
+from slowapi.util import get_remote_address
 
 from ghostcite.config import DATABASE_URL, USER_EMAIL, redact_secrets
 from ghostcite.checker import Report, run_check
@@ -73,6 +76,19 @@ app.add_middleware(
 )
 
 
+def _client_ip(request: Request) -> str:
+    # The API only accepts connections from the reverse proxy on the same
+    # host (see docker-compose.prod.yml, which binds it to 127.0.0.1), so
+    # the proxy is trusted to set this header to the real client IP.
+    forwarded = request.headers.get("x-forwarded-for")
+    return forwarded.strip() if forwarded else get_remote_address(request)
+
+
+limiter = Limiter(key_func=_client_ip)
+app.state.limiter = limiter
+app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
+
+
 class CheckReq(BaseModel):
     identifier: str
 
@@ -118,7 +134,8 @@ def _upstream_detail(e: httpx.HTTPError) -> str:
 
 
 @app.post("/api/check", response_model=Report)
-async def check_endpoint(req: CheckReq):
+@limiter.limit("10/minute")
+async def check_endpoint(req: CheckReq, request: Request):
     # Only the two failures a client can act on are translated. Anything else
     # is a bug and should surface as a 500 with a real traceback in the logs.
     try:
