@@ -38,6 +38,11 @@ CREATE TABLE IF NOT EXISTS work_cache (
     -- work). Without it these are re-requested on every single check.
     not_found        BOOLEAN DEFAULT FALSE,
     referenced_works TEXT[],
+    -- Author display names in OpenAlex order, and the journal. NULL means the
+    -- row predates author caching and should be refetched; '{}' means the work
+    -- was fetched and genuinely lists no authors.
+    authors          TEXT[],
+    venue            TEXT,
     fetched_at       TIMESTAMPTZ DEFAULT NOW()
 );
 
@@ -46,6 +51,8 @@ ALTER TABLE work_cache ADD COLUMN IF NOT EXISTS work_type TEXT;
 ALTER TABLE work_cache ADD COLUMN IF NOT EXISTS cited_by_count INT;
 ALTER TABLE work_cache ADD COLUMN IF NOT EXISTS is_retracted BOOLEAN DEFAULT FALSE;
 ALTER TABLE work_cache ADD COLUMN IF NOT EXISTS not_found BOOLEAN DEFAULT FALSE;
+ALTER TABLE work_cache ADD COLUMN IF NOT EXISTS authors TEXT[];
+ALTER TABLE work_cache ADD COLUMN IF NOT EXISTS venue TEXT;
 
 CREATE INDEX IF NOT EXISTS idx_work_cache_referenced_works
     ON work_cache USING GIN(referenced_works);

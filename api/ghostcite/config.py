@@ -1,6 +1,7 @@
 """Central config, loaded from the environment (see .env.example)."""
 
 import os
+import re
 from pathlib import Path
 from urllib.parse import quote
 
@@ -52,3 +53,17 @@ OPENALEX_API_KEY = os.getenv("OPENALEX_API_KEY", "")
 # How the key is sent: "param" puts api_key in the query string, "bearer"
 # sends an Authorization header. Verify which your account expects.
 OPENALEX_AUTH_MODE = os.getenv("OPENALEX_AUTH_MODE", "param").lower()
+
+# In "param" mode the key travels in the query string, so any httpx error
+# message -- which quotes the failing URL in full -- carries the credential.
+# Nothing derived from an exception may reach a log or a response unredacted.
+_API_KEY_PARAM_RE = re.compile(r"(api_key=)[^&\s\"'>]+", re.IGNORECASE)
+
+
+def redact_secrets(text: str) -> str:
+    """Strip the OpenAlex key out of anything bound for a log or a client."""
+    if not text:
+        return text
+    if OPENALEX_API_KEY:
+        text = text.replace(OPENALEX_API_KEY, "***")
+    return _API_KEY_PARAM_RE.sub(r"\1***", text)

@@ -18,7 +18,13 @@ ROOT = Path(__file__).resolve().parents[2]   # repo root
 API_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(API_DIR))             # so `ghostcite` imports work
 
-from ghostcite.config import DATABASE_URL, USER_EMAIL, OPENALEX_API_KEY  # noqa: E402
+from ghostcite.config import (  # noqa: E402
+    DATABASE_URL,
+    USER_EMAIL,
+    OPENALEX_API_KEY,
+    redact_secrets,
+)
+from ghostcite.db import normalize_doi  # noqa: E402
 
 # schema.sql lives under api/, the CSV under the repo-level data/ dir.
 SCHEMA_PATH = API_DIR / "sql" / "schema.sql"
@@ -39,15 +45,8 @@ def parse_year(date_str: str) -> int | None:
     return parsed.year if parsed else None
 
 
-def clean_doi(doi_str: str) -> str | None:
-    if not doi_str or not doi_str.strip():
-        return None
-    return (
-        doi_str.replace("https://doi.org/", "")
-        .replace("http://doi.org/", "")
-        .strip()
-        .lower()
-    )
+# The API returns bare DOIs too, so the normalisation lives in one place.
+clean_doi = normalize_doi
 
 
 async def setup_db(conn):
@@ -161,7 +160,8 @@ async def resolve_openalex_ids(conn):
                             updates,
                         )
             except Exception as e:
-                print(f"  batch {i} failed: {e}")
+                # The URL above carries api_key, and httpx quotes it back.
+                print(f"  batch {i} failed: {redact_secrets(str(e))}")
 
             if (i + batch) % 500 == 0 or (i + batch) >= total:
                 print(f"  {min(i + batch, total)}/{total}")

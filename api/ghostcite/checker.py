@@ -2,13 +2,31 @@ import datetime
 import time
 from typing import List, Dict, Any, Literal
 from pydantic import BaseModel
-from ghostcite.db import normalize_id, RetractionStore
-from ghostcite.openalex import OpenAlexClient, clean_title, is_retraction_notice
+from ghostcite.db import normalize_id, normalize_doi, RetractionStore
+from ghostcite.openalex import (
+    OpenAlexClient,
+    clean_title,
+    extract_authors,
+    extract_venue,
+    is_retraction_notice,
+)
 
 class Hit(BaseModel):
     openalex_id: str
+    # Bare lowercase DOI, no resolver prefix. From the registry row, so it is
+    # present for almost every hit.
+    doi: str | None
     title: str
+    # From OpenAlex, not the registry, so both are empty when the work could
+    # not be resolved. Never invent a placeholder here.
+    authors: List[str] = []
+    venue: str | None = None
+    year: int | None = None
     retraction_date: datetime.date | None
+    # The publication date the retraction date was compared against: the
+    # target's at level 1, the intermediary's at level 2. Exposed so the
+    # timing verdict can be checked rather than taken on trust.
+    citing_date: str | None = None
     # Retraction Watch RetractionNature, verbatim ("Retraction",
     # "Expression of Concern", "Correction", ...).
     nature: str | None
@@ -20,14 +38,20 @@ class Hit(BaseModel):
 
 class Intermediary(BaseModel):
     openalex_id: str
+    doi: str | None
     title: str
+    authors: List[str] = []
+    venue: str | None = None
     year: int | None
     is_itself_retracted: bool
     hits: List[Hit]
 
 class PaperRef(BaseModel):
     openalex_id: str
+    doi: str | None
     title: str
+    authors: List[str] = []
+    venue: str | None = None
     publication_year: int | None
     is_retracted: bool
 
@@ -108,12 +132,51 @@ def contamination_score(
     return round(min(100.0, density), 1)
 
 
-def build_hit(ref_id: str, citing_date: str | None, store: RetractionStore) -> Hit:
+def work_meta(works: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]]:
+    """Index works by bare ID so hits can borrow author and venue from them.
+
+    A work reaches here either straight from the API or out of work_cache;
+    save_works_to_cache() normalises both to the same authors/venue keys.
+    """
+    return {
+        normalize_id(w["id"]): w
+        for w in works
+        if w.get("id") and not w.get("not_found")
+    }
+
+
+def authors_of(work: Dict[str, Any]) -> List[str]:
+    # Cached rows carry "authors" already; a raw API work carries authorships.
+    if work.get("authors") is not None:
+        return list(work["authors"])
+    return extract_authors(work)
+
+
+def venue_of(work: Dict[str, Any]) -> str | None:
+    if "venue" in work:
+        return work.get("venue")
+    return extract_venue(work)
+
+
+def build_hit(
+    ref_id: str,
+    citing_date: str | None,
+    store: RetractionStore,
+    meta: Dict[str, Dict[str, Any]] | None = None,
+) -> Hit:
     d = store.retracted_details[ref_id]
+    # The registry has no authors or venue. Where the work was resolved on
+    # OpenAlex they come from there; otherwise they stay empty.
+    w = (meta or {}).get(ref_id) or {}
     return Hit(
         openalex_id=ref_id,
+        doi=d.get("doi"),
         title=clean_title(d["title"]) or "Untitled",
+        authors=authors_of(w),
+        venue=venue_of(w),
+        year=w.get("publication_year"),
         retraction_date=d.get("retraction_date"),
+        citing_date=citing_date,
         nature=d.get("nature"),
         severity=d.get("severity", "concern"),
         reason=d.get("reason"),
@@ -141,16 +204,19 @@ async def run_check(
     target_pub_date = target.get("publication_date")
     l1_ids = [normalize_id(r) for r in target.get("referenced_works", [])]
 
+    # The references are fetched before level 1 is assembled, because a hit
+    # takes its author list and venue from the resolved work rather than from
+    # the registry, which carries neither.
+    l1_works = await oa_client.fetch_batch(l1_ids)
+    l1_meta = work_meta(l1_works)
+
     # Level 1 Checks
     level1_hits: List[Hit] = [
-        build_hit(ref_id, target_pub_date, store)
+        build_hit(ref_id, target_pub_date, store, l1_meta)
         for ref_id in l1_ids
         if ref_id in store.flagged_set
     ]
 
-    # Level 2 Checks
-    l1_works = await oa_client.fetch_batch(l1_ids)
-    
     # Filter notices and deduplicate
     clean_l1_works = []
     seen_titles = {}
@@ -183,31 +249,46 @@ async def run_check(
             seen_titles[title_norm] = w
             clean_l1_works.append(w)
 
-    level2: List[Intermediary] = []
+    # Walk the second hop once to find which flagged works are actually
+    # reached, so only those get resolved for author and venue. That is a
+    # handful of IDs, not the whole second-hop reference set.
+    second_hop: List[tuple[Dict[str, Any], List[str]]] = []
+    flagged_l2_ids: set[str] = set()
 
     for w in clean_l1_works:
-        w_id = normalize_id(w["id"])
         w_date = w.get("publication_date")
-        w_refs = [normalize_id(r) for r in w.get("referenced_works", [])]
-
-        hits: List[Hit] = []
-        for r_id in w_refs:
+        hit_ids: List[str] = []
+        for r_id in [normalize_id(r) for r in w.get("referenced_works", [])]:
             # A paper cannot be contaminated by itself. This shows up when a
             # published version of a cited preprint cites the target back.
             if r_id == target_id:
                 self_citations_excluded += 1
                 continue
             if r_id in store.flagged_set:
-                hits.append(build_hit(r_id, w_date, store))
+                hit_ids.append(r_id)
+                flagged_l2_ids.add(r_id)
+        if hit_ids:
+            second_hop.append((w, hit_ids))
 
-        if hits:
-            level2.append(Intermediary(
-                openalex_id=w_id,
-                title=clean_title(w.get("title")) or "Untitled",
-                year=w.get("publication_year"),
-                is_itself_retracted=w_id in store.retracted_set,
-                hits=hits
-            ))
+    l2_meta = dict(l1_meta)
+    unresolved = [i for i in flagged_l2_ids if i not in l2_meta]
+    if unresolved:
+        l2_meta.update(work_meta(await oa_client.fetch_batch(unresolved)))
+
+    level2: List[Intermediary] = []
+    for w, hit_ids in second_hop:
+        w_id = normalize_id(w["id"])
+        w_date = w.get("publication_date")
+        level2.append(Intermediary(
+            openalex_id=w_id,
+            doi=normalize_doi(w.get("doi")),
+            title=clean_title(w.get("title")) or "Untitled",
+            authors=authors_of(w),
+            venue=venue_of(w),
+            year=w.get("publication_year"),
+            is_itself_retracted=w_id in store.retracted_set,
+            hits=[build_hit(r_id, w_date, store, l2_meta) for r_id in hit_ids],
+        ))
 
     all_hits = level1_hits + [h for i in level2 for h in i.hits]
     post_retraction_cnt = sum(
@@ -223,7 +304,10 @@ async def run_check(
     return Report(
         paper=PaperRef(
             openalex_id=target_id,
+            doi=normalize_doi(target.get("doi")),
             title=clean_title(target.get("title")) or "Unknown Title",
+            authors=authors_of(target),
+            venue=venue_of(target),
             publication_year=target.get("publication_year"),
             is_retracted=target.get("is_retracted", False) or target_id in store.retracted_set
         ),

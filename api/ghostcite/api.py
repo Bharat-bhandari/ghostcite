@@ -10,7 +10,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
-from ghostcite.config import DATABASE_URL, USER_EMAIL
+from ghostcite.config import DATABASE_URL, USER_EMAIL, redact_secrets
 from ghostcite.checker import Report, run_check
 from ghostcite.db import RetractionStore
 from ghostcite.openalex import OpenAlexClient
@@ -100,6 +100,23 @@ async def stats():
     return json.loads(FINDINGS.read_text())
 
 
+def _upstream_detail(e: httpx.HTTPError) -> str:
+    """A short, safe reason for a 502.
+
+    httpx puts the failing URL in its exception message, and in "param" auth
+    mode that URL contains the OpenAlex key. So the client is told the status
+    and nothing else -- never the exception text, never the URL.
+    """
+    if isinstance(e, httpx.HTTPStatusError):
+        code = e.response.status_code
+        if code == 429:
+            return "OpenAlex is rate-limiting requests (HTTP 429). Try again shortly."
+        return f"OpenAlex returned HTTP {code}."
+    if isinstance(e, httpx.TimeoutException):
+        return "OpenAlex timed out."
+    return "OpenAlex could not be reached."
+
+
 @app.post("/api/check", response_model=Report)
 async def check_endpoint(req: CheckReq):
     # Only the two failures a client can act on are translated. Anything else
@@ -107,7 +124,14 @@ async def check_endpoint(req: CheckReq):
     try:
         return await run_check(req.identifier, app.state.oa, store)
     except LookupError as e:
+        # Built from the caller's own identifier, so nothing to leak.
         raise HTTPException(status_code=404, detail=str(e))
     except httpx.HTTPError as e:
-        logger.exception("OpenAlex request failed for %s", req.identifier)
-        raise HTTPException(status_code=502, detail=f"OpenAlex unavailable: {e}")
+        # Redacted rather than logged via exception(): the traceback would
+        # reproduce the same credential-bearing URL in the log file.
+        logger.error(
+            "OpenAlex request failed for %s: %s",
+            req.identifier,
+            redact_secrets(str(e)),
+        )
+        raise HTTPException(status_code=502, detail=_upstream_detail(e))

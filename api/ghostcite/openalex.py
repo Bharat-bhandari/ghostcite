@@ -12,7 +12,13 @@ from ghostcite.config import OPENALEX_API_KEY, OPENALEX_AUTH_MODE
 logger = logging.getLogger(__name__)
 
 BASE_URL = "https://api.openalex.org/works"
-FIELDS = "id,doi,title,publication_year,publication_date,referenced_works,is_retracted,type,cited_by_count"
+FIELDS = (
+    "id,doi,title,publication_year,publication_date,referenced_works,"
+    "is_retracted,type,cited_by_count,authorships,primary_location"
+)
+
+# Enough to identify a paper on sight without turning the row into a citation.
+MAX_AUTHORS_STORED = 12
 
 MAX_RETRIES = 5
 
@@ -37,6 +43,25 @@ def clean_title(title: str | None) -> str | None:
     if not title:
         return title
     return " ".join(html.unescape(TAG_RE.sub("", title)).split())
+
+def extract_authors(work: Dict[str, Any]) -> List[str]:
+    """Author display names, in OpenAlex's own order (first author first)."""
+    names = []
+    for a in (work.get("authorships") or []):
+        name = ((a or {}).get("author") or {}).get("display_name")
+        if name:
+            names.append(" ".join(name.split()))
+        if len(names) >= MAX_AUTHORS_STORED:
+            break
+    return names
+
+
+def extract_venue(work: Dict[str, Any]) -> str | None:
+    """The journal or repository a work appeared in, where OpenAlex has one."""
+    source = ((work.get("primary_location") or {}).get("source") or {})
+    name = source.get("display_name")
+    return " ".join(name.split()) if name else None
+
 
 def is_retraction_notice(work: Dict[str, Any]) -> bool:
     work_type = (work.get("type") or "").lower()
@@ -149,6 +174,10 @@ class OpenAlexClient:
         async with self.pool.acquire() as conn:
             # Aliased to the OpenAlex API's field names so cached and freshly
             # fetched works are the same shape downstream.
+            # authors IS NULL means the row predates author/venue caching, so
+            # it is treated as a miss and refetched once. An enriched work with
+            # no listed authors stores '{}', which is not NULL and stays a hit.
+            # Tombstones carry no authors by definition and must stay hits.
             rows = await conn.fetch(
                 """
                 SELECT openalex_id AS id,
@@ -160,8 +189,12 @@ class OpenAlexClient:
                        cited_by_count,
                        is_retracted,
                        not_found,
-                       referenced_works
-                FROM work_cache WHERE openalex_id = ANY($1::text[])
+                       referenced_works,
+                       authors,
+                       venue
+                FROM work_cache
+                WHERE openalex_id = ANY($1::text[])
+                  AND (authors IS NOT NULL OR COALESCE(not_found, FALSE))
                 """,
                 clean_ids
             )
@@ -191,8 +224,12 @@ class OpenAlexClient:
             return
         records = []
         for w in works:
-            # Clean in place so the cache and the live response agree.
+            # Normalise in place so a freshly fetched work and a cached row are
+            # the same shape downstream: authorships/primary_location collapse
+            # to the authors/venue the cache stores.
             w["title"] = clean_title(w.get("title"))
+            w["authors"] = extract_authors(w)
+            w["venue"] = extract_venue(w)
             records.append((
                 normalize_id(w["id"]),
                 w.get("doi"),
@@ -202,7 +239,9 @@ class OpenAlexClient:
                 w.get("type"),
                 w.get("cited_by_count"),
                 bool(w.get("is_retracted", False)),
-                [normalize_id(r) for r in w.get("referenced_works", [])]
+                [normalize_id(r) for r in w.get("referenced_works", [])],
+                w["authors"],
+                w["venue"],
             ))
 
         async with self.pool.acquire() as conn:
@@ -210,8 +249,8 @@ class OpenAlexClient:
                 INSERT INTO work_cache (openalex_id, doi, title, year,
                                         publication_date, work_type,
                                         cited_by_count, is_retracted,
-                                        referenced_works)
-                VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9)
+                                        referenced_works, authors, venue)
+                VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)
                 ON CONFLICT (openalex_id) DO UPDATE
                 SET doi = EXCLUDED.doi,
                     title = EXCLUDED.title,
@@ -221,6 +260,8 @@ class OpenAlexClient:
                     cited_by_count = EXCLUDED.cited_by_count,
                     is_retracted = EXCLUDED.is_retracted,
                     referenced_works = EXCLUDED.referenced_works,
+                    authors = EXCLUDED.authors,
+                    venue = EXCLUDED.venue,
                     fetched_at = NOW();
             """, records)
 
@@ -271,10 +312,11 @@ class OpenAlexClient:
                 """
                 SELECT openalex_id AS id, doi, title, year AS publication_year,
                        publication_date, work_type AS type, cited_by_count,
-                       is_retracted, referenced_works
+                       is_retracted, referenced_works, authors, venue
                 FROM work_cache
                 WHERE (doi = $1 OR doi = $2)
                   AND NOT COALESCE(not_found, FALSE)
+                  AND authors IS NOT NULL
                 LIMIT 1
                 """,
                 doi,

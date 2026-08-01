@@ -8,6 +8,23 @@ def normalize_id(oa_id: str) -> str:
     return oa_id.rsplit("/", 1)[-1].strip()
 
 
+def normalize_doi(doi_str: str | None) -> str | None:
+    """Reduce a DOI to its bare lowercase form, without the resolver prefix.
+
+    OpenAlex returns "https://doi.org/10.x/y" while Retraction Watch stores
+    "10.x/y". Responses carry the bare form so a client can build its own
+    link without having to guess which shape it was given.
+    """
+    if not doi_str or not doi_str.strip():
+        return None
+    return (
+        doi_str.replace("https://doi.org/", "")
+        .replace("http://doi.org/", "")
+        .strip()
+        .lower()
+    )
+
+
 def severity_for(nature: str | None) -> str:
     """Map a Retraction Watch RetractionNature to a severity tier.
 
@@ -32,8 +49,8 @@ class RetractionStore:
             # Reinstated papers are excluded outright: the retraction was
             # reversed, so citing them is not contamination.
             rows = await conn.fetch("""
-                SELECT openalex_id, title, retraction_date, nature, reason 
-                FROM retracted 
+                SELECT openalex_id, doi, title, retraction_date, nature, reason
+                FROM retracted
                 WHERE openalex_id IS NOT NULL
                   AND NOT COALESCE(reinstated, FALSE);
             """)
@@ -49,6 +66,7 @@ class RetractionStore:
                     self.retracted_set.add(bare_id)
                 self.retracted_details[bare_id] = {
                     "openalex_id": bare_id,
+                    "doi": normalize_doi(r["doi"]),
                     "title": r["title"],
                     "retraction_date": r["retraction_date"],
                     "nature": r["nature"],

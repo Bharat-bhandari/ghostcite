@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/*
+ * Palette from the approved design. Encoding rule: severity is the mark's
+ * FILL, timing is the mark's POSITION on a 40px axis. Colour and wording
+ * reinforce timing but are never its only carrier, so the whole system
+ * survives greyscale and deuteranopia. Only post_retraction gets alarm red.
+ */
+:root {
+  --page: #f2f0ec;
+  --surface: #faf9f6;
+  --border: #ddd9d1;
+  --rule: #e5e2dc;
+  --rule-light: #efece6;
+  --hairline: #c9c5bd;
+  --field: #b9b4ab;
+
+  --ink: #171614;
+  --ink-2: #3d3a35;
+  --ink-3: #57544e;
+  --muted: #6f6c66;
+  --faint: #94908a;
+
+  /* Neutral timing: predates the notice. Deliberately not a colour. */
+  --mark: #4a4741;
+  --axis: #dcd8d1;
+  --tick: #8b8880;
+
+  /* post_retraction — the only alarm in the product. */
+  --alarm: #9d2f1e;
+  --alarm-text: #7d2517;
+  --alarm-sub: #8a5347;
+  --alarm-bg: #fbeeeb;
+  --alarm-axis: #e0c9c3;
+
+  /* unclear_timing — inside the 90-day publication lag. */
+  --ochre: #8a6410;
+  --ochre-text: #6d4f0c;
+  --ochre-sub: #7a6437;
+  --ochre-bg: #f7f1e0;
+  --ochre-axis: #e3d5b4;
+
+  /* unclear — missing data reads as missing, never as clean. */
+  --unknown: #9a968f;
+  --unknown-axis: #c9c5bd;
+
+  --link: #1f4f6b;
+  --link-hover: #123b52;
+  --link-rule: #c8d6dd;
+  --link-rule-hover: #7fa3b5;
+
+  --track: #eceae5;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-rule: var(--rule);
+  --color-rule-light: var(--rule-light);
+  --color-hairline: var(--hairline);
+  --color-field: var(--field);
+
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+
+  --color-mark: var(--mark);
+  --color-axis: var(--axis);
+  --color-tick: var(--tick);
+
+  --color-alarm: var(--alarm);
+  --color-alarm-text: var(--alarm-text);
+  --color-alarm-sub: var(--alarm-sub);
+  --color-alarm-bg: var(--alarm-bg);
+  --color-alarm-axis: var(--alarm-axis);
+
+  --color-ochre: var(--ochre);
+  --color-ochre-text: var(--ochre-text);
+  --color-ochre-sub: var(--ochre-sub);
+  --color-ochre-bg: var(--ochre-bg);
+  --color-ochre-axis: var(--ochre-axis);
+
+  --color-unknown: var(--unknown);
+  --color-unknown-axis: var(--unknown-axis);
+
+  --color-link: var(--link);
+  --color-track: var(--track);
+
+  /*
+   * System stack only. Nothing to fetch at build or run time, no layout
+   * shift. Charter carries paper titles because they are quotations from
+   * the literature; the mono face carries identifiers and figures.
+   */
+  --font-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia,
+    "Times New Roman", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas,
+    "Liberation Mono", monospace;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Base layer, so a utility like `text-ink` can still override the link ink. */
+@layer base {
+  a {
+    color: var(--link);
+    text-decoration: none;
+    border-bottom: 1px solid var(--link-rule);
+  }
+  a:hover {
+    color: var(--link-hover);
+    border-bottom-color: var(--link-rule-hover);
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+summary {
+  list-style: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
