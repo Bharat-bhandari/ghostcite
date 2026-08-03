@@ -1,6 +1,7 @@
 import { HitRow } from "./HitRow";
 import { Level2Group } from "./Level2Group";
 import { LegendStrip, SummaryBlock } from "./SummaryBlock";
+import { TimingDistribution } from "./TimingDistribution";
 import { doiUrl, formatAuthors, openAlexUrl } from "@/lib/status";
 import type { Report } from "@/lib/types";
 
@@ -74,6 +75,7 @@ export function ResultView({ report }: { report: Report }) {
     level2.flatMap((i) => i.hits.map((h) => h.openalex_id)),
   ).size;
   const level2Hits = level2.reduce((sum, i) => sum + i.hits.length, 0);
+  const allHits = [...level1, ...level2.flatMap((i) => i.hits)];
 
   return (
     <article>
@@ -122,7 +124,8 @@ export function ResultView({ report }: { report: Report }) {
       ) : (
         <>
           <div className="px-5 md:px-10">
-            <SummaryBlock summary={summary} />
+            <SummaryBlock summary={summary} distinctLevel2Papers={distinctFlagged} />
+            <TimingDistribution hits={allHits} />
             <LegendStrip />
           </div>
 

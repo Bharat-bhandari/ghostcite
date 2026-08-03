@@ -28,14 +28,34 @@ function SeverityRow({
   );
 }
 
-export function SummaryBlock({ summary }: { summary: Summary }) {
+export function SummaryBlock({
+  summary,
+  distinctLevel2Papers,
+}: {
+  summary: Summary;
+  /**
+   * Distinct flagged papers behind the level-2 hits, vs. the hit count
+   * itself — the same retracted paper often gets reached via more than one
+   * intermediary. Omitted (or equal to the hit count) when there's no
+   * distinction worth drawing.
+   */
+  distinctLevel2Papers?: number;
+}) {
   const retractions = summary.level1_retractions + summary.level2_retraction_hits;
   const concerns = summary.level1_concerns + summary.level2_concern_hits;
   const totalHits = retractions + concerns;
   const post = summary.post_retraction_count;
+  const level2Hits = summary.level2_retraction_hits + summary.level2_concern_hits;
+  const showDistinct =
+    distinctLevel2Papers != null && distinctLevel2Papers < level2Hits;
 
   return (
-    <div className="grid gap-7 border-t border-ink py-6 md:grid-cols-[200px_1fr_300px] md:gap-9">
+    // The 200px/300px fixed columns need ~1024px before the middle 1fr has
+    // enough room for its own `sm:grid-cols-2` — at `md` (768px) that middle
+    // column is only ~180-250px, too narrow, and its inner grid (keyed to
+    // the viewport, not this column's actual width) overlaps badly. `lg`
+    // stacks single-column until there's room for both breakpoints at once.
+    <div className="grid gap-7 border-t border-ink py-6 lg:grid-cols-[200px_1fr_300px] lg:gap-9">
       <div>
         <div className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-faint">
           Heuristic score
@@ -72,9 +92,12 @@ export function SummaryBlock({ summary }: { summary: Summary }) {
             <span className="font-mono">
               Level 2 — via {summary.level2_count}{" "}
               {summary.level2_count === 1 ? "paper" : "papers"}
+              {showDistinct ? (
+                <span className="text-faint"> ({distinctLevel2Papers} distinct)</span>
+              ) : null}
             </span>
             <span className="ml-auto font-mono text-[13px] tabular-nums text-ink">
-              {summary.level2_retraction_hits + summary.level2_concern_hits}
+              {level2Hits}
             </span>
           </div>
         </div>

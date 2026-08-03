@@ -1,6 +1,72 @@
 import { POOLED } from "@/lib/findings";
 import type { Example } from "@/lib/types";
 
+/** One paper in the chain: a small square (filled = retracted, hollow =
+ * merely reached the state below it) plus a caption. */
+function ChainNode({
+  letter,
+  caption,
+  tone,
+}: {
+  letter: string;
+  caption: string;
+  tone: "alarm" | "mid" | "faint";
+}) {
+  const markStyle =
+    tone === "alarm"
+      ? { background: "var(--alarm)" }
+      : tone === "mid"
+        ? { border: "2px solid var(--ink-3)" }
+        : { border: "1.5px solid var(--faint)" };
+  const textClass =
+    tone === "alarm" ? "text-alarm-text" : tone === "mid" ? "text-ink-3" : "text-faint";
+
+  return (
+    <div className="flex w-[74px] flex-none flex-col items-center gap-1.5 text-center">
+      <span aria-hidden="true" className="box-border h-[13px] w-[13px]" style={markStyle} />
+      <span className={`font-mono text-[9px] leading-[1.35] tracking-[0.01em] ${textClass}`}>
+        <span className="font-semibold">{letter}</span> · {caption}
+      </span>
+    </div>
+  );
+}
+
+/** Hairline connector with a small arrowhead, aligned to the node marks. */
+function ChainArrow() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 32 10"
+      preserveAspectRatio="none"
+      className="mt-[5.5px] h-[10px] w-[26px] flex-1"
+    >
+      <line x1="0" y1="5" x2="25" y2="5" stroke="var(--hairline)" strokeWidth="1" />
+      <path d="M23 1.5 L30 5 L23 8.5" fill="none" stroke="var(--hairline)" strokeWidth="1.2" />
+    </svg>
+  );
+}
+
+/**
+ * The contamination chain: A is retracted, B cites A and is never updated, C
+ * cites B and looks entirely clean. This is the second hop in one glance —
+ * the reason the whole tool exists. Under 120px tall, legible at 375px.
+ */
+function ContaminationChain() {
+  return (
+    <div
+      role="img"
+      aria-label="Paper A is retracted. Paper B cites A and is never updated, so it keeps looking normal. Paper C cites B and looks entirely clean — this second hop is what nothing else checks."
+      className="mb-6 flex max-w-[300px] items-start md:mb-7"
+    >
+      <ChainNode letter="A" caption="retracted" tone="alarm" />
+      <ChainArrow />
+      <ChainNode letter="B" caption="cites A, unchanged" tone="mid" />
+      <ChainArrow />
+      <ChainNode letter="C" caption="cites B, looks clean" tone="faint" />
+    </div>
+  );
+}
+
 /**
  * Landing / empty state. Every figure here comes from lib/findings.ts, which
  * mirrors the committed pooled run — nothing on this page is illustrative.
@@ -27,8 +93,20 @@ export function Landing({
   const scale = (count: number) => `${(count / indirect.count) * 100}%`;
 
   return (
-    <div className="grid gap-10 px-5 pt-9 pb-12 md:grid-cols-[1fr_400px] md:gap-16 md:px-10 md:pt-14">
-      <div>
+    // The 400px-fixed right column only leaves the left one ~220px between
+    // `md` (768px) and roughly 830px — enough to force the headline into a
+    // ragged one-or-two-words-per-line wrap. `lg` gives the left column full
+    // width until there's actually room to split.
+    <div className="grid gap-10 px-5 pt-9 pb-12 md:px-10 md:pt-14 lg:grid-cols-[1fr_400px] lg:gap-16">
+      {/*
+        `min-w-0`: same grid-item overflow as elsewhere — without it, this
+        column won't shrink below ContaminationChain's fixed-width nodes
+        (3 × 74px, `flex-none`), which briefly exceeds the 1fr track's fair
+        share right as the two-column layout kicks in (~768-830px) and drags
+        the whole page wider.
+      */}
+      <div className="min-w-0">
+        <ContaminationChain />
         <h1 className="max-w-[520px] font-serif text-[26px] font-medium leading-[1.24] tracking-[-0.015em] text-pretty md:text-[34px]">
           Does this paper stand on retracted work — one hop out, or two?
         </h1>
@@ -68,10 +146,18 @@ export function Landing({
           </div>
 
           {examples.length > 0 ? (
-            <div className="mt-3.5 flex flex-wrap items-start gap-2">
-              <span className="mt-2 mr-1 font-mono text-[10.5px] uppercase tracking-[0.06em] text-faint">
+            <div className="mt-3.5">
+              {/*
+                The label used to share a row with the chips, which ate
+                enough width that the first chip wrapped alone and the rest
+                dropped to a second row together — a lopsided 1-then-2
+                layout. Giving it its own line lets the chips wrap as one
+                even group.
+              */}
+              <span className="mb-2 block font-mono text-[10.5px] uppercase tracking-[0.06em] text-faint">
                 Try
               </span>
+              <div className="flex flex-wrap items-start gap-2">
               {examples.map((example) => (
                 <button
                   key={example.identifier}
@@ -87,12 +173,13 @@ export function Landing({
                   </span>
                 </button>
               ))}
+              </div>
             </div>
           ) : null}
         </form>
       </div>
 
-      <div className="border-t border-rule pt-6 md:border-t-0 md:border-l md:pt-0 md:pl-8">
+      <div className="border-t border-rule pt-6 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8">
         <div className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-faint">
           Why the second hop
         </div>

@@ -194,13 +194,28 @@ function daysApart(citingDate: string | null, retractionDate: string | null): nu
   return Math.round(Math.abs(cited.getTime() - notice.getTime()) / DAY);
 }
 
-function spanWords(days: number): string {
+export function spanWords(days: number): string {
   if (days < 45) return `${days} ${days === 1 ? "day" : "days"}`;
   const months = Math.round(days / 30.44);
   if (months < 12) return `${months} mo`;
   const years = Math.floor(months / 12);
   const rest = months % 12;
   return rest === 0 ? `${years} yr` : `${years} yr ${rest} mo`;
+}
+
+/**
+ * Days between citing and retraction, signed: positive means cited after the
+ * retraction, negative before. Null if either date is missing — callers must
+ * exclude those from a continuous axis rather than plotting them at zero.
+ */
+export function signedDaysApart(
+  citingDate: string | null,
+  retractionDate: string | null,
+): number | null {
+  const cited = parseDate(citingDate);
+  const notice = parseDate(retractionDate);
+  if (!cited || !notice) return null;
+  return Math.round((cited.getTime() - notice.getTime()) / DAY);
 }
 
 /**

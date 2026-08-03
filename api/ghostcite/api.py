@@ -27,9 +27,14 @@ FINDINGS = ROOT / "data" / "findings" / "summary.json"
 # waits on a cold lookup.
 EXAMPLES = [
     {
+        "identifier": "10.1111/cts.13050",
+        "label": "Reimagining peer review for translational health science",
+        "note": "43 of its 46 flagged citations came after the retraction — the finding this tool exists to catch.",
+    },
+    {
         "identifier": "10.1016/S0140-6736(20)31180-6",
         "label": "The Surgisphere hydroxychloroquine study",
-        "note": "Retracted June 2020. Its own references were all cited in good faith.",
+        "note": "Retracted June 2020 — but every citation here predates the notice. The good-faith case.",
     },
     {
         "identifier": "10.1038/nature04533",

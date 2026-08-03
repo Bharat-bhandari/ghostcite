@@ -23,7 +23,7 @@ services:
       POSTGRES_PASSWORD: ${PGPASSWORD:?set PGPASSWORD in .env.production}
       POSTGRES_DB: ${PGDATABASE:-ghostcite}
     volumes:
-      - ghostcite_pgdata:/var/lib/postgresql/data
+      - ghostcite_prod_pgdata:/var/lib/postgresql/data
     ports:
       - "127.0.0.1:5433:5432"
     healthcheck:
@@ -75,5 +75,5 @@ services:
       - "127.0.0.1:3002:3000"
 
 volumes:
-  ghostcite_pgdata:
-    name: ghostcite_pgdata
+  ghostcite_prod_pgdata:
+    name: ghostcite_prod_pgdata

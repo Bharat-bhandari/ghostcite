@@ -1,5 +1,24 @@
+import type { CSSProperties } from "react";
 import { STATUS } from "@/lib/status";
 import type { Severity, Status } from "@/lib/types";
+
+/**
+ * Fill/border for a single mark, shared by every place a citation gets
+ * drawn as a square — the individual row (below) and the aggregate timing
+ * strip. Solid = retraction, hollow = concern, dashed = no timing data.
+ */
+export function markDotStyle(status: Status, severity: Severity): CSSProperties {
+  const { mark } = STATUS[status];
+  const solid = severity === "retraction" && !mark.dashed;
+  return {
+    background: solid ? mark.ink : "transparent",
+    border: mark.dashed
+      ? `1.5px dashed ${mark.ink}`
+      : solid
+        ? "none"
+        : `2px solid ${mark.ink}`,
+  };
+}
 
 /**
  * The whole encoding in 40×14px.
@@ -25,7 +44,6 @@ export function TimingMark({
   className?: string;
 }) {
   const { mark } = STATUS[status];
-  const solid = severity === "retraction" && !mark.dashed;
 
   return (
     <span
@@ -53,15 +71,7 @@ export function TimingMark({
       {/* the citation */}
       <span
         className="absolute top-[2px] h-[10px] w-[10px] box-border"
-        style={{
-          left: `${mark.left}px`,
-          background: solid ? mark.ink : "transparent",
-          border: mark.dashed
-            ? `1.5px dashed ${mark.ink}`
-            : solid
-              ? "none"
-              : `2px solid ${mark.ink}`,
-        }}
+        style={{ left: `${mark.left}px`, ...markDotStyle(status, severity) }}
       />
     </span>
   );

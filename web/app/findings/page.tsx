@@ -61,7 +61,14 @@ export default function FindingsPage() {
   return (
     <main className="px-5 pt-9 pb-14 md:px-10 md:pt-12">
       <div className="grid gap-10 md:grid-cols-[minmax(0,640px)_1fr] md:gap-16">
-        <div>
+        {/*
+          Without `min-w-0`, this grid item's intrinsic min-width is `auto`,
+          which below `md` (no explicit column track yet) grows to fit the
+          table's `min-w-[560px]` — the overflow escapes the table's own
+          `overflow-x-auto` wrapper and drags the whole page wider instead of
+          scrolling internally.
+        */}
+        <div className="min-w-0">
           <h1 className="font-serif text-[24px] font-medium leading-[1.26] tracking-[-0.012em] text-pretty md:text-[30px]">
             Second-hop exposure to retracted literature in {n} recent papers
           </h1>
